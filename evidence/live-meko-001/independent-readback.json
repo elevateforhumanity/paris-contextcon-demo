@@ -1,0 +1,28 @@
+{
+  "source": "Meko conversation_list independent server readback",
+  "synthetic_only": true,
+  "roles": [
+    {
+      "agent_id": "ZORA",
+      "messages": 36,
+      "memories_added": 0
+    },
+    {
+      "agent_id": "LIZZY",
+      "messages": 36,
+      "memories_added": 0
+    },
+    {
+      "agent_id": "ELLIE",
+      "messages": 36,
+      "memories_added": 0
+    },
+    {
+      "agent_id": "PARIS",
+      "messages": 36,
+      "memories_added": 6
+    }
+  ],
+  "credentials_included": false,
+  "personal_metadata_removed": true
+}

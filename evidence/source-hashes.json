@@ -1,0 +1,10 @@
+{
+  "paris_demo/__init__.py": "f7442c05b65230189886c1960c99acff5097ef3439c0bbcf418e326d8b14381d",
+  "paris_demo/model.py": "edd6ee4be08677069dceaad1ec021244deafbe3eb0e9deb6e44ee4b5bcabc4c1",
+  "paris_demo/run.py": "87bfc5b0b28c2ff9cbd1db32ef04736732c4632041f57b3964445a3441d334d4",
+  "paris_demo/meko.py": "a2b6f28bddc7154b45dd238f1b5143b77e10971180ca39dedbbed8670eee1f9c",
+  "paris_demo/inspect.py": "9aee06b30db61802e830b0cd3316b21f4c1bd6d83ccbd27db64e060654f185b9",
+  "paris_demo/core.py": "dc80b0bc760d5eb2c118283c3a69ea1574a257c47a529bffebb58b4b93db53e0",
+  "tests/test_demo.py": "cc49058838d04c728b2f0c12a0f7a33f94a2a40eddc52c72b04391c357ff829b",
+  "tests/test_model.py": "20a116340e5db545f44e5241a6e1ea0ff0d08fde596a15feef493a0ecda416c1"
+}

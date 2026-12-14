@@ -1,0 +1,28 @@
+test_36_ticket_quality_equal_and_less_diagnosis (test_demo.CoreTests.test_36_ticket_quality_equal_and_less_diagnosis) ... ok
+test_all_roles_contribute_each_ticket (test_demo.CoreTests.test_all_roles_contribute_each_ticket) ... ok
+test_duplicate_checkout_event_activates_once (test_demo.CoreTests.test_duplicate_checkout_event_activates_once) ... ok
+test_failing_verifier_never_learns (test_demo.CoreTests.test_failing_verifier_never_learns) ... ok
+test_memory_injection_cannot_select_arbitrary_action (test_demo.CoreTests.test_memory_injection_cannot_select_arbitrary_action) ... ok
+test_memory_read_is_scope_bound_and_writer_preserved (test_demo.CoreTests.test_memory_read_is_scope_bound_and_writer_preserved) ... ok
+test_stale_precondition_refused (test_demo.CoreTests.test_stale_precondition_refused) ... ok
+test_trace_tampering_and_role_impersonation (test_demo.CoreTests.test_trace_tampering_and_role_impersonation) ... ok
+test_unknown_problem_escalates_without_learning (test_demo.CoreTests.test_unknown_problem_escalates_without_learning) ... ok
+test_unverified_memory_never_saved (test_demo.CoreTests.test_unverified_memory_never_saved) ... ok
+test_verifier_detects_collateral_change (test_demo.CoreTests.test_verifier_detects_collateral_change) ... ok
+test_schema_drift_cannot_drop_datapack (test_demo.MekoContractTests.test_schema_drift_cannot_drop_datapack) ... ok
+test_source_error_is_not_a_cache_miss (test_demo.MekoContractTests.test_source_error_is_not_a_cache_miss) ... ok
+test_tool_error_fails_closed (test_demo.MekoContractTests.test_tool_error_fails_closed) ... ok
+test_conflicting_memory_escalates (test_demo.MekoParsingTests.test_conflicting_memory_escalates) ... ok
+test_realistic_nested_search_result (test_demo.MekoParsingTests.test_realistic_nested_search_result) ... ok
+test_wrong_run_scope_and_failed_verdict_rejected (test_demo.MekoParsingTests.test_wrong_run_scope_and_failed_verdict_rejected) ... ok
+test_observed_metadata_string_and_conversation_id (test_demo.ObservedMekoSchemaTests.test_observed_metadata_string_and_conversation_id) ... ok
+test_real_executor_parses_provider_usage (test_model.ModelHTTPTests.test_real_executor_parses_provider_usage) ... ok
+test_real_executor_rejects_model_action_change (test_model.ModelHTTPTests.test_real_executor_rejects_model_action_change) ... ok
+test_credentials_missing_never_fall_back (test_model.ModelSeamTests.test_credentials_missing_never_fall_back) ... ok
+test_model_decision_and_usage_in_evidence (test_model.ModelSeamTests.test_model_decision_and_usage_in_evidence) ... ok
+test_model_refusal_prevents_apply_and_learning (test_model.ModelSeamTests.test_model_refusal_prevents_apply_and_learning) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.196s
+
+OK

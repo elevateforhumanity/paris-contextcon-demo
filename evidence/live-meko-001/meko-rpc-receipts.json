@@ -1,0 +1,962 @@
+[
+  {
+    "tool": "conversation_create",
+    "response_hash": "9dd56db8972e11ebfb0bbaffca06682ed52d50e907f8056a158bcd8dedfb393a",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "a5bbe9f2d524f2bd835c0b8e7b4046525c948e8f0b02df07e5a1c2751ca1986e",
+    "ok": true
+  },
+  {
+    "tool": "conversation_create",
+    "response_hash": "f70be9125c91c15477628152481687e77c69ef37d437fbc92b3bd4455694e082",
+    "ok": true
+  },
+  {
+    "tool": "memory_add",
+    "response_hash": "8b098648dc2b8389a2e11287debc767119b4aab7c2fb52e9f9ae4e1705b6e418",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "b16c5ee8fd604e626bcccb95f6207564e207c2e32644e1454056ed8926287fae",
+    "ok": true
+  },
+  {
+    "tool": "conversation_create",
+    "response_hash": "c5fb5579addc7b767b637543fe0438b24fa5bdbc5f0885fa879e6de7d0e23690",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "932914d9bbd52c8bc7b318987af32720760b97d41dfc36c8aff82dd6a190aa46",
+    "ok": true
+  },
+  {
+    "tool": "conversation_create",
+    "response_hash": "cd784edad80d658b1df3bdc6255dbd116d972a8b01a2f61dbf0d2b4d5c2b48bf",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "cd3b4a55a4f30566918d24943836e53bf41e47ed99a2a69b19a17badf46c82ab",
+    "ok": true
+  },
+  {
+    "tool": "conversation_create",
+    "response_hash": "ded5ea970fcaccd76c182ae8dbde9ca10f6717fc5e3a3540f364004231922e80",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a8e13832e8daaba8b561fc31437e4dc6040830bfbdf5087548d63f1ef44dbdfa",
+    "ok": true
+  },
+  {
+    "tool": "conversation_create",
+    "response_hash": "280cbac9a60e04809dc0b657a8fc04a2a6e2c91700bdb4ad2a538c552ed78fd0",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "398cbdf5b78a89a69433f3f8323bea2ef8abdce8a7f287c9c4ec43104293d27e",
+    "ok": true
+  },
+  {
+    "tool": "memory_add",
+    "response_hash": "47eb8d2eaeea4c3e0022ca7285ba6da166ea90ffa771596e00a0f7f8ed35e46c",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "5cafd91dd7d59a9c1f171e3f1605ad7b7fc9783107aaf2cfad80de29f36e31ae",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "714368d5ad1be7483cea2a7bdeefc7f6bf71db2125a85adcb265bb891d79025c",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "eaa62f851eaf7ff4e703c75a49e30cc62069ce817305b7c2cc9a8fe2f658117b",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a79ffb9f394cd4f1cf59d8c4852e6b55bb80712d34d7d4793fab7ec6215693a3",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "c479b5d3f4ad6ea272224de8be33c7c869c66e756ca6d7931e102bd9a4157652",
+    "ok": true
+  },
+  {
+    "tool": "memory_add",
+    "response_hash": "9a9b8bc636bc61ee7496a72938c30b4d7658a407654ce5ae080851259695bdb0",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1542783160d170bec06aa9e7a991ab2e53d288308adfbe37cf8fe45b6c803027",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "4d974276cbf803b846cef44065f300de9639fdb7c92369d454310a0fb1ddd54a",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "13ad231ada242e85aa76652aae581ecab72a0dc56118ef3794a3bc3bbf3b9a72",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d1425bba3928ac3413c0d0e2446c8299884ceec7fdae62835a8a3bb8592cac30",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "41c5b8ca6530a2ccd88baa6f843a3d265e8ef807a49fe34954217851f10e7d48",
+    "ok": true
+  },
+  {
+    "tool": "memory_add",
+    "response_hash": "57e4953c082b9dc881205af1419714563f038a774cdfcb914090195e30f4eb5a",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "5ae49e51381c9ad995a0ad10720e758978d9d0acb2a8a37a6d5e4a95ff5099ff",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "111ca0136da1b08ab40982db92b68c3c30ced739e859f6adaaa2fbbe19153a56",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "b4d02639080b719ae4fe3e4e3445e1ec79c9ef01f806fb50f63fb1bb9091f9b8",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "8c9365e9d16dfdd06abde7a42fc09cb67de6987d076b6269ceb96003dbeb4682",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "07b44d99bfd21cb85e0b1c5cb6cfe6a4a3d1bf4ec1a21aaf6cbeaee417194172",
+    "ok": true
+  },
+  {
+    "tool": "memory_add",
+    "response_hash": "fb5c8da83fd9739cae4495744ca9b24cc387b86113ae5251dcedb31f6b87e323",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d5b4a6835d8b7ea02cbd08cbcbf7edf16492a9f9a8dc069cb0a36263685942fb",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "6698369ea925a1a075e525ef72018cc7dad6c4f94beccd486150f34f1ba09c0b",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "797ffb350296b933e25e905ceaba18127f666a25a5b04e24856b4e36a11a26c5",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "e194c840c6cfba68062c93babf11659f0f8f91e913e3efaa9f04a94e7c46e957",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "a8ab0ea6beb44c69d7948ba8941f512b7f54a5fe48ea4d810e2929618b7e5b53",
+    "ok": true
+  },
+  {
+    "tool": "memory_add",
+    "response_hash": "6e567bc895356d215245a3bb1284e71e1403d9bfe0cc5a52289a359ae1695c3a",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "0e7968fcb3d94c4bbecc7069d91d626290147844c3306962311e574824dcd58a",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "136010167922fd914b0b3215ad83fc63fcab9f992d1f155e97e9f5a48f4550c0",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "c61b6abf6bc75c75a676fd187b0533b05aa26998e7bbd19ceceb7450f6f54c55",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d9571622ff1a9903020a2b3b8d49e2cc927f3b61af37cf17f61163c2b27314fb",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "c7faddbfee5f05ae2c171cbc67cd6a646a9f4606de26c1bc7692f7d81a4e8a33",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "0173f1bc6afe4e9fff07ba6744c060b442783978584e8f0fa0554a50ed5ef70f",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "9fb5b5fef747b6c551cd3f1abd6be47c325249e6c981df8a0f9aef2bd636cdaa",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a4231929d074f98fa9009e344dd63c6358bcb065f8e9b268c820587b738c6f21",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "4d2660503c8d2d67e0c1063198e7714b172375d0c034f8249a6f01938f9aec54",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "e6998e10853d7721a9d6c59a0a710ce45aa30190c8df5130bc5691f9459459e7",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "46e44f910f6c08412a05b96107056b3f7edb6918474a4fdea3ad0bd80bd9ca6d",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "5e8c379cafdc91fb413be0a2f93f41ea013ae950e93abb2b8829ac388658bd33",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "f9a9d238f773b15ca697b4a6b7f94e2cf056441deaef0a16b4e7057444f9b3f2",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "414d9ca10a07c72376009f9d979a879833ae48402bbde6090ee36fa5d49eb074",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "267142e27378c0bb03b1eb0ba1e23501608d01aa0c6805678898190942b109e8",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1aafb0d6c7bf2dd43826f9a93d2c1e155758ba9945cf87f3d553fb3cfa5cfdcb",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1899dda5ad7e6f1119a81e64eec456d17e1eb2da58322f76d9c3d9d644e4758c",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "054d38aa159b6546ab0f2bc501c3f7323862c4a712aa947ca9571caf26e802f5",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "ce17ed091823619e9afbcc3f6a2310aa3642d549843f8b510998037146e1481f",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0b615b20c6a725dd260c54cd187872085273aefe1c5748ed9fb1d75855178b33",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "155c086f1705e628609f9416e1aab60f83d1323444d8fe428c8e25936a1be962",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a82e456834e223f919bc2a9660c0b1c14766bab759bdb462137be668dbde301c",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "b93c6ab796625d618563d20144ec63ba0e3186fa9dd15a740363792727b1d2d6",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "02b876eb0dbbd1eb1ca15a553d7183f37780274d2f1c8adec383c157a6103a74",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0740496ba875408910627f284e327fc239583d6ee3b9df1afd7931f2646950cc",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "80508c44ba8ec1cccd3b9073868c6aff456cd59be834bd319d1b37b705529330",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "16bb89a7f9f4cdccee042471163f32fd5526f844cfead0970b97141b5cce4bdc",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d8ee30062c3d4cfc419123b76410bd9108d04e68d2725a98de441e7e1d481d4c",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a92743838032269670253cee8e891899037738bf21ce93adb75fa33ac7eacf88",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "038d467d2fa4ad688926496f28ed5314ac95af7d0a1cddff9a78e5a72c052ed9",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "20b2ec0cdd3d7bbf32427240a82d6b9c7180d8fcab1c1eac7e729ac2468c8b9e",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "c7ea1d1d9e2fd33746bb0b0318086bb7f8e7a8bf03e31e5f63ab6dbe4567cb6c",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "731b31df1dec59af0d895bb07c82fded9362e6d947b466751eb9b36ba9c7d5d3",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a4c6943ea2948ca3b0de990bd09fc6566ca407dbdd3f020fd9b17d87ee83e8ad",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "6753781e3048c71e2ce996500cdb926cafcb250c9dd061df29f07af75a5d88ca",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "b7040c2106ce7d11f35bd1f7c538b5c57a056addaa9b0ed03e80341cb0a3d63f",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "f240444361431a04b44c28d784add755126969cd69c70a4e12685f9ff66715f5",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "bbaacb31644438f510130cb69314b6e2bf5874ed17cfb00da6d0d1565f5788d0",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "512096c5d0955bd67b74148a8502912b44b712c87bd2c9bf98e0469e5a3b3e60",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "e6998e10853d7721a9d6c59a0a710ce45aa30190c8df5130bc5691f9459459e7",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "13b0fd97e9cfb2174baaa91c334b37db3dc05ead7490f7cc2a10cae619e83f73",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "c1338c436c9cd0bab1dfa2c05b4c813938972f2ae6ef3d810fb8a38ece965371",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "70624c5245f2c0f232f6be021af116daaab4d14d927a43345b0201842b19a052",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "23f8d75c1fbe34d91d8dae258abbd8c45b3c00050f462f4b06cf5ec849bf196b",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0631f6c8df5b49f264151e0b0adfb13f0ca3b553d181bb7511b0cf3e55970982",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "6d918e325f9cdb563d090ef075a648780e96dd67b0c372b48d9134d2caf4a896",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "e75c857f4c83b9772acbb7b8a2ce3d2611de39f246ba19bca08be48f30c4cd37",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "8127ba19ff651305c39bbd0241cd165325118a9db55f28b2dcab12fc70bea544",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "90b801790cd1bb7efd40ad7299df750004ca212caf9a369c33ac96d743f3fef8",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0b615b20c6a725dd260c54cd187872085273aefe1c5748ed9fb1d75855178b33",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "db1f3a1f1717f46e2b0e24a7834d3da1bd9a2b8e9f45d45babf9d626c4f89925",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "22f0d0d92a046aa47174e8a4e9e7a1d66af9c4bce0b8260a3174a4f83eab8775",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "ab7e29f1c4fdbf68c7cc54631f4f902cd37f6a939eb499dd6d6c871033674ccf",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "eccf41a3eb8e375095c492444f27398471c459749f908c6f7490b1fe7d23df24",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0740496ba875408910627f284e327fc239583d6ee3b9df1afd7931f2646950cc",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "93b80a24aab6aaa66224edae34e06fee9cb351a9adb3fcdb7e0e7651b4c87225",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "50369f1c6ab1c99a76fed83514b48c96c06b1bb7d03b625659b5579207995bfd",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1b3835cac44604f60f69c41e37425d82f138de8fd9568e71620aa3a7d03e157e",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a94e8f96b8051eb7cdd4f9031efdebc7b5fc52be0b6785d23d32f2bb4583c74a",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "038d467d2fa4ad688926496f28ed5314ac95af7d0a1cddff9a78e5a72c052ed9",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "c722e6908da2e495d0900b501d92c540f44d42047f3a379b8d9eda6fff18d97d",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "df9d0bf50eb35c713754e99002c65f31c251635f54b677cda62a2aa7ea5cebe5",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1393490e78be0619a8c72a944aec85208669c415e7b77c6d139c2a4a7fd4427b",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "34706ddb311f0893d00efa6a8dfcb26895a3442216522744f0a71ccb48d3a6f7",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "6753781e3048c71e2ce996500cdb926cafcb250c9dd061df29f07af75a5d88ca",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "85d608e087c607452358862deb40e01a9a4170eeb565e12d685c778474f16275",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "287502976e35598c79d4e2f14dc01affe276fdfd1ff525ad2c16f3f2281ed2cb",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "ec71a2dd38040dcf35c6ae96025fe76af4ae023245bcf9f87fd38f527cc4547a",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "2df65e8077e7ffd9ed4f9709a7b4a25ce239fb459cb3e5d45e5943d85d009852",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0ae23153172d8a10e2518abd35e956e8a7830f54570ded87e8a1020b63d1c52a",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "f27e7c2b5fb286e579b60e6ae27c9bdeeaaa3b23b9a74ee8b4706c4320745fc1",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "773deca020aab0c354b896ecbc8a7251919cf268c04db6c61ae0c1fcd1fe9a0f",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "91456c7e893106bbea9b135c2517c2441cda748e4cdc8244d403ab966033c261",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "f60b2aae629fb7f9eac715fea6b9866483e72a323d506e09b63991b2a7c95857",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "ca6702becba8461d3772e09a05a6e194d96d14d4d4b78fa82af48a71bcf63557",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "209b4c8e5e5e9def5756f8eb440d7f29782bed08a39e2366926db06553167999",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "00f0945b932d7633c6f08db3590af0d7c0d02a23fa7bf6768a83310ab2d180bf",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d7d7785e7ef325088895f5dea71b73fc5c2b088fd898ca374b4b1de5356aab21",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "010931ed9cc19fd751abf8eb634eabee7d2a305155d4c3c7555b7685d124c8c3",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "9040f2aac99bdadf25c7eb03f03b40751f9785692068a0801ee55157cb743e00",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "bddd43cd944d3ba81dfea49bb35651d69a21a661c720ac6b1502fd0f8df71279",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "4d3f43cb7a36c63498acc8ca4bb7b1432d8223c1f7e42bc043a9418e4a43e293",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "2e1acfca25e936af09707273560d268f435c6582becdb0d51f59aa83fb662494",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "b8c440db55803c2427a8f38580332525288b96f8fc5ff094ad398983f4ccd607",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "bab2525ea05e8616b3764336234b5163cd37c8b1109af5e6ab9cb5ce1eb4f1bc",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "2a64bfe67515214f7dc6cb01f24beece171546ba6b9a7f0731be462f0072585f",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "cf5b439b3a42849ee770dd9f5fca792a0897ac9bcb82209d7e6f649a38d6d4dd",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "ac14ebf5c68e91fc3359e05fb56173eb47b61b2ae56ebf6d605bec51af936906",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a1145bca08f04c2dc75068bb914aa1b5e602f88137d4239c53eeb38ddafd0bf9",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "038d467d2fa4ad688926496f28ed5314ac95af7d0a1cddff9a78e5a72c052ed9",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1d348128cfe94520f2755fae27e400d94cbc66714ceaff243d57b7a1809a854a",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "8fef36ee68c25f0ffed9783770e469557292e07ac150f34d84c399a3cd3625e8",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "7f06669af9d2ecb4db4df4e76267c96c47918b2ee4e6b1778b1fb058dce986db",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "f8b8b522cc5242adc139b0c40c8280d4444820345107f68d253db5f9bfd2281e",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "a8d5f8988f750ec195bba26a2825b37a0bb4a7d5d960e1c08bcc8db3053c7dae",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "b999ce67eebada28b90aabfd0eb59ddbbc87cb5d4a893f5ed8a888e14d77bdf9",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "558b436d6939564e84038a115c859e696dcddc1e17e3989c0b78e388010cd251",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "0e35367602ec6a9691d3ff3d89197b74a42df4d4fa6606a66f0c2851856e6c83",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1ea5a76dcbe37d060e8b796421ec3c61d1b26c24b449c62e4e852c556a025529",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "e6998e10853d7721a9d6c59a0a710ce45aa30190c8df5130bc5691f9459459e7",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d6d1b7e91c97bf9483732916190bac0586bc56a15d4869f9989cdb05e57052b1",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "77ada5493f3753edd0f2e3feca1a926775403e49930dab4be3d1d2967719434a",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "6e428cd144ee2e99ed538408c687c9606a1b2085685063cf11f11ab857af6ee1",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "0e31f8c28fc6386358458f3216d09eee66e5bb856a3bf9e491ab7bebb1f74e51",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0631f6c8df5b49f264151e0b0adfb13f0ca3b553d181bb7511b0cf3e55970982",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d1fe9b037a3835fdfca1535a9b1f102bcec02699e1bf1e8b15fa8beab25ecbbb",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "8d93048fff17218cce960ffcb23b5162915d23186be48d84613cd4fbe4e75ed4",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "484473115c3a2931726f0d3708fd5c5d297de8d2ffc257efb6b79f0c155024db",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "c421933b7268d16a08613be99c5e5f36d7333fcc3e6323c8d2fb789552dbd24e",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0b615b20c6a725dd260c54cd187872085273aefe1c5748ed9fb1d75855178b33",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "91858a92dbc39d46a7da2b150870aed91ee946a05e2c20ec112799bfdbff93a3",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "c65de1e2fb97a70fa418640692dc782ebf6fbb43dba8c89f09be84512da94fd7",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1b99727038bfcb0891e119e230b750a1cdaa1ac8d1952fdcb50c6eb1ff1d2453",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "49d012f04b48fbfb629dac366afdbb8a74bfe93d679e2f6b528b13bb0b42774e",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "bab2525ea05e8616b3764336234b5163cd37c8b1109af5e6ab9cb5ce1eb4f1bc",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "19a59f5eec3ee7ad62c7b364b7e5fdbdc3f516ff23898049fbf5401ee3f78c77",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "e5b64d0506d3882223f5c601d4ad368a5ba47972e543eb7444c928410db56885",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d3e310cda8ec99950a970a9d3e6559b69495fce8f7b1421df3e2703c9c43cece",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "457e75f8222e2afc456b2b6850f5a80060c64fef0ef8a086be1e4b9a6a60a1e0",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "038d467d2fa4ad688926496f28ed5314ac95af7d0a1cddff9a78e5a72c052ed9",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "34271a1fa917881e9b0a710177d5c7795d90b2848353f96a55e646be071bedeb",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d417c2fe9b3334d7a07a720b166c814abff2ea76ba82437303720286bed26b81",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "5a53585c4d4942e0410cf209816a3149e30204138e8867037c93ebeb9c55ef51",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d64afab85b211b2c880c9acaad441196106c6a0ef127f5f37c22c396b7489eac",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "a8d5f8988f750ec195bba26a2825b37a0bb4a7d5d960e1c08bcc8db3053c7dae",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "e59aba275d1113cfe6542b4981599bd8258fc7178ebbdb53c419f030bf36d287",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "7f2d4d76903e5c8761498aedd39d755971d979f870a80949c538b22ef5571670",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "3b47d2260e968420ec58326f389c72262e6f43c78eb820ed774887424f5a88fa",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "e62450aa59d4e34e17337ab465affdeaf2b050b2d0700cf1635e49d8b6788bb1",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "e6998e10853d7721a9d6c59a0a710ce45aa30190c8df5130bc5691f9459459e7",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "e7806dd19d5cee9e1b405d93ebb19c983df8854f32cb26aa48e8fe5c079a2e9c",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "e7b1ac48a15f465710f215bb544b52797f1af8752f2355f43e70e90485cd085f",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "06a45d2b94bfd19dc31b88d6c1fcf3bfd0c23b7822896fdea2b79d78378489b4",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "97a3f0c65b96b0c7e508dfd4c62a78e2c5b0ecf2220476c0dd8b36dc19bae49d",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "da6e13cf454618ec5d49658d8f09a10f17e35908e4ca73d94fb7a27aaf24acba",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "259e338a62b49c4e3ff838d20c3b91f5a274206bf4c85a8d67301bc91794c6be",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "1d7f6539ddc3046b74d7bc9a3955f2303f896e77b2f791baf6f789e9bddf8b79",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "b96055cd0be119ff3538ebb6ffa1cc1dba3a4108e5586bfd7b3b810d07b99596",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "fea4abfba483e4b9c15461b334e1efbaf0ca19d0eba9cc7074f8eeb6e68f412d",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "0b615b20c6a725dd260c54cd187872085273aefe1c5748ed9fb1d75855178b33",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "8f240c1fd32f0fec8b1c7af1d40fc918e5afcec56cac0f98763bb14e8486e16f",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "da330e625e8da0eb78038947538714200302266b339a7a55f3372a3492b81e7f",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a6c989fc066953c9f8a2834f5d81753cc41fc1f8ec84af80c9dbae1ff2890d23",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "0e9c03366e605aabd4d17e83aca5128664ea6b49df0d0b65bd2320af505e1460",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "bab2525ea05e8616b3764336234b5163cd37c8b1109af5e6ab9cb5ce1eb4f1bc",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "893a02259ac13b63ab0f64a966376ad3a56e7e839fa7f8f57fd1e663506f5c39",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "edfe1ada66d26227d5fc48403f90250840956c451d67aaaa7c875fc42ccffbcc",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a7495373d2d3740c7ae1b4217ecad807e2ac0e8ce9034566dd314aee58130518",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "9046472f92a41880f290a787d20ec970275c09bc6323a327e645f43e9a7e0fe7",
+    "ok": true
+  },
+  {
+    "tool": "context_search",
+    "response_hash": "aa2db53d7e059c3789c522693d3db88603c256797fd43fee3dab66f63188bbc0",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "07d0114c979632766a46d868650d44fd992a9388e5e5cdd64c6cb2105c74cd1b",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "3fc4489b1668b017d85cea084204ab5bc64f2583906e6fa2b0f568f8b01330b3",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "a310d0eb8124cedee791dbcb867903baa3397c8ae8a1b04c0cd1ed8808a95648",
+    "ok": true
+  },
+  {
+    "tool": "conversation_add_message",
+    "response_hash": "d5457c855f39b0697db5333823321a3ee9e49f175773b7423ee1845678b7eb2f",
+    "ok": true
+  }
+]

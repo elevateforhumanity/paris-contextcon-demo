@@ -1,0 +1,23 @@
+{
+  "source": "Original synthetic adaptation of inspected PARIS architecture",
+  "track": "Agentic support / Never Solve It Twice",
+  "tests_passed": 23,
+  "live_meko_verified": true,
+  "tickets_resolved": 36,
+  "cross_agent_reuses": 30,
+  "diagnostic_probes_baseline": 126,
+  "diagnostic_probes_meko": 51,
+  "role_conversation_messages": 144,
+  "successful_meko_tool_receipts": 192,
+  "new_repair_memories": 6,
+  "model_inference_verified": false,
+  "recorded_video_created": true,
+  "repository_published": true,
+  "contest_submitted": false,
+  "submission_ready": false,
+  "remaining": [
+    "Verify model-backed acceptance and provider usage",
+    "Complete organizer form with required presentation and demo link",
+    "Publish the competition entry and verify receipt"
+  ]
+}

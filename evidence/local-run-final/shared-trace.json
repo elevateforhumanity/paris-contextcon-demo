@@ -1,0 +1,2972 @@
+[
+  {
+    "sequence": 0,
+    "ticket": "SYN-001",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "workbook",
+      "retrieved": null,
+      "accepted": false,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "e9834b6da652cf84d956ca132154ac5122015308768bda61f63a35397fe8be0f"
+  },
+  {
+    "sequence": 1,
+    "ticket": "SYN-001",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "diagnose",
+    "details": {
+      "probes": 1,
+      "field": "save_endpoint",
+      "source": "sandbox-observation"
+    },
+    "previous": "e9834b6da652cf84d956ca132154ac5122015308768bda61f63a35397fe8be0f",
+    "hash": "9643534adbebca686d9f82bdf93d9f301ae13b627a35ce17bd7575689ea75352"
+  },
+  {
+    "sequence": 2,
+    "ticket": "SYN-001",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "save_endpoint",
+      "before": "legacy",
+      "after": "v2",
+      "reused": false
+    },
+    "previous": "9643534adbebca686d9f82bdf93d9f301ae13b627a35ce17bd7575689ea75352",
+    "hash": "2f243b63156a5a64108a0ee469bcd80b9482f2a0ded49dea6ca6cda19a6fcc2e"
+  },
+  {
+    "sequence": 3,
+    "ticket": "SYN-001",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-001",
+      "state_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3",
+      "synthetic": true
+    },
+    "previous": "2f243b63156a5a64108a0ee469bcd80b9482f2a0ded49dea6ca6cda19a6fcc2e",
+    "hash": "bfcf2f49f12938eed1d69d79009fbbb229ee35914e4d7f100753e32e864a25b2"
+  },
+  {
+    "sequence": 4,
+    "ticket": "SYN-001",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "workbook",
+      "preserved_other_state": true,
+      "before_hash": "8a6cf7601a0653f960d74e36528d020fa1e1ad7d2573b777dbdde239f33db2d5",
+      "after_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3"
+    },
+    "previous": "bfcf2f49f12938eed1d69d79009fbbb229ee35914e4d7f100753e32e864a25b2",
+    "hash": "9e6306cab1d32f30f8108acb069e950e0e0874cf377a423ff490d4ea0a5f6bc2"
+  },
+  {
+    "sequence": 5,
+    "ticket": "SYN-001",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "learn-verified",
+    "details": {
+      "verifier": "ZORA",
+      "proof_hash": "e632f69d16b998225f371b30ac602aa06ae45644b56c6328a05abfbe0f5c1454",
+      "receipt": {
+        "backend": "local-contract-double",
+        "memory_id": "82fc10033ef055b7fbaa48ec913234d959937bb0d12a98d7f6df58fb89b0fe59"
+      }
+    },
+    "previous": "9e6306cab1d32f30f8108acb069e950e0e0874cf377a423ff490d4ea0a5f6bc2",
+    "hash": "a3f6d44087d351b302e66a08eb60ffda2a4bb030107ac7b81f3181025492d24a"
+  },
+  {
+    "sequence": 6,
+    "ticket": "SYN-002",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "checkout",
+      "retrieved": null,
+      "accepted": false,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "a3f6d44087d351b302e66a08eb60ffda2a4bb030107ac7b81f3181025492d24a",
+    "hash": "75bd36151270547732957a7cced79b56f45d3c2ad34d8d3ceb89241862f3e4f5"
+  },
+  {
+    "sequence": 7,
+    "ticket": "SYN-002",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "diagnose",
+    "details": {
+      "probes": 2,
+      "field": "idempotency",
+      "source": "sandbox-observation"
+    },
+    "previous": "75bd36151270547732957a7cced79b56f45d3c2ad34d8d3ceb89241862f3e4f5",
+    "hash": "fd5ebccc92df1ec86f87aff664c4c24a60462e8ae5ad4a056b645c97310347c7"
+  },
+  {
+    "sequence": 8,
+    "ticket": "SYN-002",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "idempotency",
+      "before": false,
+      "after": true,
+      "reused": false
+    },
+    "previous": "fd5ebccc92df1ec86f87aff664c4c24a60462e8ae5ad4a056b645c97310347c7",
+    "hash": "40a1114cbf46b28ce25717a4cb3462a377b323d8e3caef96b8f844dd59583402"
+  },
+  {
+    "sequence": 9,
+    "ticket": "SYN-002",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-002",
+      "state_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111",
+      "synthetic": true
+    },
+    "previous": "40a1114cbf46b28ce25717a4cb3462a377b323d8e3caef96b8f844dd59583402",
+    "hash": "ec80081f24359e38c91aeae02f8b14b476f2a325efaa86c9d45ad27d6df77497"
+  },
+  {
+    "sequence": 10,
+    "ticket": "SYN-002",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "checkout",
+      "preserved_other_state": true,
+      "before_hash": "65bd32f02864dd975fa581a5cddfba05421e2a795ab59d4b7468d07b7dac4a74",
+      "after_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111"
+    },
+    "previous": "ec80081f24359e38c91aeae02f8b14b476f2a325efaa86c9d45ad27d6df77497",
+    "hash": "1dc507e7a1eb07fdcb945b676f9e4e99adbbf4e832383f2859bad3722c289a6f"
+  },
+  {
+    "sequence": 11,
+    "ticket": "SYN-002",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "learn-verified",
+    "details": {
+      "verifier": "ZORA",
+      "proof_hash": "0ce6b4542b60f062e04395329ee3599940ef42470416710400b1ad0c1ac53695",
+      "receipt": {
+        "backend": "local-contract-double",
+        "memory_id": "87b9e9381243a23c7009dd5101eccbcab12070d8c351efdd11639032e090f65e"
+      }
+    },
+    "previous": "1dc507e7a1eb07fdcb945b676f9e4e99adbbf4e832383f2859bad3722c289a6f",
+    "hash": "0ca57416ce976d1f5539cd2cae55fa97770b32a22a85da7b07fa3aebb0a384a1"
+  },
+  {
+    "sequence": 12,
+    "ticket": "SYN-003",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "onboarding",
+      "retrieved": null,
+      "accepted": false,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "0ca57416ce976d1f5539cd2cae55fa97770b32a22a85da7b07fa3aebb0a384a1",
+    "hash": "387307397a4b7d8ecf3450cee9d1650581af5f09e7dfc85f5e89883bc5cd7a99"
+  },
+  {
+    "sequence": 13,
+    "ticket": "SYN-003",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "diagnose",
+    "details": {
+      "probes": 3,
+      "field": "notification_caught",
+      "source": "sandbox-observation"
+    },
+    "previous": "387307397a4b7d8ecf3450cee9d1650581af5f09e7dfc85f5e89883bc5cd7a99",
+    "hash": "c8cf89b021e5a617b42b31e4037ca0c61962205d5ba99807453eb9808714066b"
+  },
+  {
+    "sequence": 14,
+    "ticket": "SYN-003",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "notification_caught",
+      "before": false,
+      "after": true,
+      "reused": false
+    },
+    "previous": "c8cf89b021e5a617b42b31e4037ca0c61962205d5ba99807453eb9808714066b",
+    "hash": "930bba403ecd54396645f38c414cd6f0d59e899e239d1c71c3d571b4b9118683"
+  },
+  {
+    "sequence": 15,
+    "ticket": "SYN-003",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-003",
+      "state_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d",
+      "synthetic": true
+    },
+    "previous": "930bba403ecd54396645f38c414cd6f0d59e899e239d1c71c3d571b4b9118683",
+    "hash": "850162a93f6527a45f848d800f8f3817f6fb88938ea2cb9fbac368465c13e51e"
+  },
+  {
+    "sequence": 16,
+    "ticket": "SYN-003",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "onboarding",
+      "preserved_other_state": true,
+      "before_hash": "e6180f2c50e53150a4358cbd06b8c16601a7455d3dfd6a525f8f863334722104",
+      "after_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d"
+    },
+    "previous": "850162a93f6527a45f848d800f8f3817f6fb88938ea2cb9fbac368465c13e51e",
+    "hash": "9af1ae4f5f49d37f1a012203d4ba5fda1cba388c08878abb14431e98bc023b41"
+  },
+  {
+    "sequence": 17,
+    "ticket": "SYN-003",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "learn-verified",
+    "details": {
+      "verifier": "ZORA",
+      "proof_hash": "4946383107bdc878e16f9280b49cb98afeb662e94b85b942485803deaafacde9",
+      "receipt": {
+        "backend": "local-contract-double",
+        "memory_id": "388e18088b85f563e783942b0522536e9cc42690616567ecb666f56072e4fe6f"
+      }
+    },
+    "previous": "9af1ae4f5f49d37f1a012203d4ba5fda1cba388c08878abb14431e98bc023b41",
+    "hash": "da6a1771ab7cfdb9cdc623f281d6b692e205fe3699bef29164034e6d57240ec4"
+  },
+  {
+    "sequence": 18,
+    "ticket": "SYN-004",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "portal",
+      "retrieved": null,
+      "accepted": false,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "da6a1771ab7cfdb9cdc623f281d6b692e205fe3699bef29164034e6d57240ec4",
+    "hash": "15cb42e2a0bfa817ad74f84a9bda286f1a7872c4b69c00a974006cdb50bc70d2"
+  },
+  {
+    "sequence": 19,
+    "ticket": "SYN-004",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "diagnose",
+    "details": {
+      "probes": 4,
+      "field": "main_visible",
+      "source": "sandbox-observation"
+    },
+    "previous": "15cb42e2a0bfa817ad74f84a9bda286f1a7872c4b69c00a974006cdb50bc70d2",
+    "hash": "946bbd1bcc756075f7c519a8adb6a32850de287dc5c6bc21e48b5d1d3576e92f"
+  },
+  {
+    "sequence": 20,
+    "ticket": "SYN-004",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "main_visible",
+      "before": false,
+      "after": true,
+      "reused": false
+    },
+    "previous": "946bbd1bcc756075f7c519a8adb6a32850de287dc5c6bc21e48b5d1d3576e92f",
+    "hash": "22d499bf220bf98b8f71abd0c175afe08c402c2458ce36e287c9b4a8d4fa6dfd"
+  },
+  {
+    "sequence": 21,
+    "ticket": "SYN-004",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-004",
+      "state_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68",
+      "synthetic": true
+    },
+    "previous": "22d499bf220bf98b8f71abd0c175afe08c402c2458ce36e287c9b4a8d4fa6dfd",
+    "hash": "9d8900745efb6db3502ee0bd846046104d1cdc26f350b8ff91eb05031c2cb545"
+  },
+  {
+    "sequence": 22,
+    "ticket": "SYN-004",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "portal",
+      "preserved_other_state": true,
+      "before_hash": "7c28574daf2d095cadeb04ea62b640d95c8565f8598bbff5360cd8ae6c42cc45",
+      "after_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68"
+    },
+    "previous": "9d8900745efb6db3502ee0bd846046104d1cdc26f350b8ff91eb05031c2cb545",
+    "hash": "95dc8c50b888a24ffdeb3656971892c0456956cf4e173887db2895244b1a1a46"
+  },
+  {
+    "sequence": 23,
+    "ticket": "SYN-004",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "learn-verified",
+    "details": {
+      "verifier": "ZORA",
+      "proof_hash": "48d153a61385f54bcffad264b701924a48176227694f5c6fa1ae24bb503b2b7a",
+      "receipt": {
+        "backend": "local-contract-double",
+        "memory_id": "a88047536d93846c60863d33b6a93a6a53a50dd1995013abe4a9bf52c2a599e7"
+      }
+    },
+    "previous": "95dc8c50b888a24ffdeb3656971892c0456956cf4e173887db2895244b1a1a46",
+    "hash": "92d2140dc6248f3a23ce3d33ae45addab1d98e7fe58e3fd54df8239ce873c9b5"
+  },
+  {
+    "sequence": 24,
+    "ticket": "SYN-005",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "clock",
+      "retrieved": null,
+      "accepted": false,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "92d2140dc6248f3a23ce3d33ae45addab1d98e7fe58e3fd54df8239ce873c9b5",
+    "hash": "71f54d659de3dc138f91b15a35e1a1df6e2808b9163b0c8f817aeec2f4401ffc"
+  },
+  {
+    "sequence": 25,
+    "ticket": "SYN-005",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "diagnose",
+    "details": {
+      "probes": 5,
+      "field": "timezone",
+      "source": "sandbox-observation"
+    },
+    "previous": "71f54d659de3dc138f91b15a35e1a1df6e2808b9163b0c8f817aeec2f4401ffc",
+    "hash": "b1ab751544c0858a2b9e0ee1c4afb949749ea7eaa3ffc0f63fe1508477bb23a4"
+  },
+  {
+    "sequence": 26,
+    "ticket": "SYN-005",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "timezone",
+      "before": "UTC",
+      "after": "America/New_York",
+      "reused": false
+    },
+    "previous": "b1ab751544c0858a2b9e0ee1c4afb949749ea7eaa3ffc0f63fe1508477bb23a4",
+    "hash": "4ac8c7152c66483d58b187f012a4e4901f214e18a6fe31d8bc9ea25668f670db"
+  },
+  {
+    "sequence": 27,
+    "ticket": "SYN-005",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-005",
+      "state_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982",
+      "synthetic": true
+    },
+    "previous": "4ac8c7152c66483d58b187f012a4e4901f214e18a6fe31d8bc9ea25668f670db",
+    "hash": "00b2eef1f456ae50edfd7177be3006f6a117e782e4a1f356a08bb1b5d030184c"
+  },
+  {
+    "sequence": 28,
+    "ticket": "SYN-005",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "clock",
+      "preserved_other_state": true,
+      "before_hash": "e5e2547468af8a16f0516d825bb58f2582790a4f4ed919009acc3d251386fcbf",
+      "after_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982"
+    },
+    "previous": "00b2eef1f456ae50edfd7177be3006f6a117e782e4a1f356a08bb1b5d030184c",
+    "hash": "03d4ccfb653554885058c382638fd149036029ac4e233c1f13000146b3901c1c"
+  },
+  {
+    "sequence": 29,
+    "ticket": "SYN-005",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "learn-verified",
+    "details": {
+      "verifier": "ZORA",
+      "proof_hash": "583149c098c3ea091ddfb7496bf52e9b83bcad4c1b29401e48c9901fc1dcc2b4",
+      "receipt": {
+        "backend": "local-contract-double",
+        "memory_id": "2ba13108ae2183752a35e1377ac13feaced34a50d0737689006f15943b0fd91a"
+      }
+    },
+    "previous": "03d4ccfb653554885058c382638fd149036029ac4e233c1f13000146b3901c1c",
+    "hash": "db67347d1134bdccb0918a096d7abc1833e4d16a967d2ead75b19d9bb62acfb2"
+  },
+  {
+    "sequence": 30,
+    "ticket": "SYN-006",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "course",
+      "retrieved": null,
+      "accepted": false,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "db67347d1134bdccb0918a096d7abc1833e4d16a967d2ead75b19d9bb62acfb2",
+    "hash": "30643b9f92de70ea7ca4203a887e1a2eb1c8cdf1bfce664de9fd540e18d1f9b5"
+  },
+  {
+    "sequence": 31,
+    "ticket": "SYN-006",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "diagnose",
+    "details": {
+      "probes": 6,
+      "field": "media_ready",
+      "source": "sandbox-observation"
+    },
+    "previous": "30643b9f92de70ea7ca4203a887e1a2eb1c8cdf1bfce664de9fd540e18d1f9b5",
+    "hash": "ef52632ade761a59f5060d9df1bb3482dce98d7c5f8a0889b7b6929cdedc4f40"
+  },
+  {
+    "sequence": 32,
+    "ticket": "SYN-006",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "media_ready",
+      "before": false,
+      "after": true,
+      "reused": false
+    },
+    "previous": "ef52632ade761a59f5060d9df1bb3482dce98d7c5f8a0889b7b6929cdedc4f40",
+    "hash": "2d07c9db6e561aaad86fdbc287bca0d28ffc60df55613bedfe7b6352c0236498"
+  },
+  {
+    "sequence": 33,
+    "ticket": "SYN-006",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-006",
+      "state_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724",
+      "synthetic": true
+    },
+    "previous": "2d07c9db6e561aaad86fdbc287bca0d28ffc60df55613bedfe7b6352c0236498",
+    "hash": "e87aa1cac9025a2cfc8a2787e9af96484a5afee442770577e91956b3ba6431b4"
+  },
+  {
+    "sequence": 34,
+    "ticket": "SYN-006",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "course",
+      "preserved_other_state": true,
+      "before_hash": "532e1a3075225b3517d4b5e633dae84bbae0a345e6f6931b9d23f2249b2d8cad",
+      "after_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724"
+    },
+    "previous": "e87aa1cac9025a2cfc8a2787e9af96484a5afee442770577e91956b3ba6431b4",
+    "hash": "c1e8626d99110976b588667d567aa5589c95333cba0a8ee9d5f890716fe76922"
+  },
+  {
+    "sequence": 35,
+    "ticket": "SYN-006",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "learn-verified",
+    "details": {
+      "verifier": "ZORA",
+      "proof_hash": "e054247b3e2452cc5d8959755237ef17bc559f0a0d7d8e0c245f10abab64560d",
+      "receipt": {
+        "backend": "local-contract-double",
+        "memory_id": "4707996c6eea789ec1c28ae7229a4bcf6ea7c8802bebbdc70fd52473ca1d103c"
+      }
+    },
+    "previous": "c1e8626d99110976b588667d567aa5589c95333cba0a8ee9d5f890716fe76922",
+    "hash": "1c98920062db6a180612540e4ba3c084b4bb3ef67e91052451af4ae7f60c6170"
+  },
+  {
+    "sequence": 36,
+    "ticket": "SYN-007",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "workbook",
+      "retrieved": "SYN-001",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "1c98920062db6a180612540e4ba3c084b4bb3ef67e91052451af4ae7f60c6170",
+    "hash": "2419f41c24cba888fc2be430395718c39cb5202e0ac07c1efdfb1842c5858d68"
+  },
+  {
+    "sequence": 37,
+    "ticket": "SYN-007",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-001",
+      "evidence_hash": "e632f69d16b998225f371b30ac602aa06ae45644b56c6328a05abfbe0f5c1454",
+      "action": "save_endpoint"
+    },
+    "previous": "2419f41c24cba888fc2be430395718c39cb5202e0ac07c1efdfb1842c5858d68",
+    "hash": "2598301b405df0c5a4106b7b3e99bb1de4d14701c110c4725322d6c988127803"
+  },
+  {
+    "sequence": 38,
+    "ticket": "SYN-007",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "save_endpoint",
+      "before": "legacy",
+      "after": "v2",
+      "reused": true
+    },
+    "previous": "2598301b405df0c5a4106b7b3e99bb1de4d14701c110c4725322d6c988127803",
+    "hash": "cd81b9761a72cc144415adc0b3a719a824fea735a5c246d2e72f01fd17b72b00"
+  },
+  {
+    "sequence": 39,
+    "ticket": "SYN-007",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-007",
+      "state_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3",
+      "synthetic": true
+    },
+    "previous": "cd81b9761a72cc144415adc0b3a719a824fea735a5c246d2e72f01fd17b72b00",
+    "hash": "643c0e43c33131df0d5cfd58077d81ac5c52c2a6f51a6f0290292f1d553b5039"
+  },
+  {
+    "sequence": 40,
+    "ticket": "SYN-007",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "workbook",
+      "preserved_other_state": true,
+      "before_hash": "8a6cf7601a0653f960d74e36528d020fa1e1ad7d2573b777dbdde239f33db2d5",
+      "after_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3"
+    },
+    "previous": "643c0e43c33131df0d5cfd58077d81ac5c52c2a6f51a6f0290292f1d553b5039",
+    "hash": "5f4a2a97752189d93a2385e2314d88255f3e52380e455d83776d272fd8fdb275"
+  },
+  {
+    "sequence": 41,
+    "ticket": "SYN-008",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "checkout",
+      "retrieved": "SYN-002",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "5f4a2a97752189d93a2385e2314d88255f3e52380e455d83776d272fd8fdb275",
+    "hash": "3492efb1360688f660bec27806bf37f8ed5305c53e4a91ff63174b2bc69bc4f6"
+  },
+  {
+    "sequence": 42,
+    "ticket": "SYN-008",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-002",
+      "evidence_hash": "0ce6b4542b60f062e04395329ee3599940ef42470416710400b1ad0c1ac53695",
+      "action": "idempotency"
+    },
+    "previous": "3492efb1360688f660bec27806bf37f8ed5305c53e4a91ff63174b2bc69bc4f6",
+    "hash": "e32f6d9c515097eec937f99f85918b7daf414c4d3a5dbdf043442c75c6bc2982"
+  },
+  {
+    "sequence": 43,
+    "ticket": "SYN-008",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "idempotency",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "e32f6d9c515097eec937f99f85918b7daf414c4d3a5dbdf043442c75c6bc2982",
+    "hash": "5e33878cd3b4da0d5854f71b6b13c98be7899691e742f540be3a55b5131a1aab"
+  },
+  {
+    "sequence": 44,
+    "ticket": "SYN-008",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-008",
+      "state_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111",
+      "synthetic": true
+    },
+    "previous": "5e33878cd3b4da0d5854f71b6b13c98be7899691e742f540be3a55b5131a1aab",
+    "hash": "0c7155b998ec6983b822413610c2cf8ff9e8ded08cbaacbd5993213420ad0cf7"
+  },
+  {
+    "sequence": 45,
+    "ticket": "SYN-008",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "checkout",
+      "preserved_other_state": true,
+      "before_hash": "65bd32f02864dd975fa581a5cddfba05421e2a795ab59d4b7468d07b7dac4a74",
+      "after_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111"
+    },
+    "previous": "0c7155b998ec6983b822413610c2cf8ff9e8ded08cbaacbd5993213420ad0cf7",
+    "hash": "c199cf4da4e6fc6c5194d906e882c1beb4204cc60b1f372d5197e98cd05054f1"
+  },
+  {
+    "sequence": 46,
+    "ticket": "SYN-009",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "onboarding",
+      "retrieved": "SYN-003",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "c199cf4da4e6fc6c5194d906e882c1beb4204cc60b1f372d5197e98cd05054f1",
+    "hash": "d9470d65b7014b8be8d07738958e851ef4e0c37a5f973c82f5431a6647e120a1"
+  },
+  {
+    "sequence": 47,
+    "ticket": "SYN-009",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-003",
+      "evidence_hash": "4946383107bdc878e16f9280b49cb98afeb662e94b85b942485803deaafacde9",
+      "action": "notification_caught"
+    },
+    "previous": "d9470d65b7014b8be8d07738958e851ef4e0c37a5f973c82f5431a6647e120a1",
+    "hash": "44c27452c97338c67440a584d8b8266ac6bb71282d4155dbfc14f72c65776ffe"
+  },
+  {
+    "sequence": 48,
+    "ticket": "SYN-009",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "notification_caught",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "44c27452c97338c67440a584d8b8266ac6bb71282d4155dbfc14f72c65776ffe",
+    "hash": "6018c59cd3d1954c3d534394da07e1684f705ef217367223c1476f85c9029105"
+  },
+  {
+    "sequence": 49,
+    "ticket": "SYN-009",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-009",
+      "state_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d",
+      "synthetic": true
+    },
+    "previous": "6018c59cd3d1954c3d534394da07e1684f705ef217367223c1476f85c9029105",
+    "hash": "997771664bbca71decc5dc6a593d20e5e6deac063f0cc2c28f3d9d8f22c99224"
+  },
+  {
+    "sequence": 50,
+    "ticket": "SYN-009",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "onboarding",
+      "preserved_other_state": true,
+      "before_hash": "e6180f2c50e53150a4358cbd06b8c16601a7455d3dfd6a525f8f863334722104",
+      "after_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d"
+    },
+    "previous": "997771664bbca71decc5dc6a593d20e5e6deac063f0cc2c28f3d9d8f22c99224",
+    "hash": "723aacd6b1b0c457e66b6a9273d897ef8953709dd56124e7997b8fdde1b1de36"
+  },
+  {
+    "sequence": 51,
+    "ticket": "SYN-010",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "portal",
+      "retrieved": "SYN-004",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "723aacd6b1b0c457e66b6a9273d897ef8953709dd56124e7997b8fdde1b1de36",
+    "hash": "e6e66ad8737d506f64099236bb82a18fb63d5bfd60008c1702649e4674d92049"
+  },
+  {
+    "sequence": 52,
+    "ticket": "SYN-010",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-004",
+      "evidence_hash": "48d153a61385f54bcffad264b701924a48176227694f5c6fa1ae24bb503b2b7a",
+      "action": "main_visible"
+    },
+    "previous": "e6e66ad8737d506f64099236bb82a18fb63d5bfd60008c1702649e4674d92049",
+    "hash": "312edbcfdf55f015f089049d9188186cfed0290f245f3b50dbebefda93043059"
+  },
+  {
+    "sequence": 53,
+    "ticket": "SYN-010",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "main_visible",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "312edbcfdf55f015f089049d9188186cfed0290f245f3b50dbebefda93043059",
+    "hash": "1db14eca70106a4e2eb4e91f19825cf675d1e4bdf8e1e34016a2325bc3a87348"
+  },
+  {
+    "sequence": 54,
+    "ticket": "SYN-010",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-010",
+      "state_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68",
+      "synthetic": true
+    },
+    "previous": "1db14eca70106a4e2eb4e91f19825cf675d1e4bdf8e1e34016a2325bc3a87348",
+    "hash": "7eebeb780d27dafbdd1c7ba1f602b5c863f2c2d5ccbdf1bcca406e98ea616e9b"
+  },
+  {
+    "sequence": 55,
+    "ticket": "SYN-010",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "portal",
+      "preserved_other_state": true,
+      "before_hash": "7c28574daf2d095cadeb04ea62b640d95c8565f8598bbff5360cd8ae6c42cc45",
+      "after_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68"
+    },
+    "previous": "7eebeb780d27dafbdd1c7ba1f602b5c863f2c2d5ccbdf1bcca406e98ea616e9b",
+    "hash": "5d8a035330d522929f6b221c1663073b41d076dbe63005c8f1c707132031f968"
+  },
+  {
+    "sequence": 56,
+    "ticket": "SYN-011",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "clock",
+      "retrieved": "SYN-005",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "5d8a035330d522929f6b221c1663073b41d076dbe63005c8f1c707132031f968",
+    "hash": "54e35b9074b1812788f4b3f580addb91596fe18d118cb42067c03089cc79db52"
+  },
+  {
+    "sequence": 57,
+    "ticket": "SYN-011",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-005",
+      "evidence_hash": "583149c098c3ea091ddfb7496bf52e9b83bcad4c1b29401e48c9901fc1dcc2b4",
+      "action": "timezone"
+    },
+    "previous": "54e35b9074b1812788f4b3f580addb91596fe18d118cb42067c03089cc79db52",
+    "hash": "605135eaad0209c8d32f8f9da8ddb256ad871471cdead0605a8391cb0c7df20b"
+  },
+  {
+    "sequence": 58,
+    "ticket": "SYN-011",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "timezone",
+      "before": "UTC",
+      "after": "America/New_York",
+      "reused": true
+    },
+    "previous": "605135eaad0209c8d32f8f9da8ddb256ad871471cdead0605a8391cb0c7df20b",
+    "hash": "24ad015ed6603b76297d7b073526d1994365437a89b0142b474864fddc1c492f"
+  },
+  {
+    "sequence": 59,
+    "ticket": "SYN-011",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-011",
+      "state_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982",
+      "synthetic": true
+    },
+    "previous": "24ad015ed6603b76297d7b073526d1994365437a89b0142b474864fddc1c492f",
+    "hash": "ac3022c570c4c7473f5fa5c78c02ae22ff93d0d1c389173c866e9a6dcdbc54cf"
+  },
+  {
+    "sequence": 60,
+    "ticket": "SYN-011",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "clock",
+      "preserved_other_state": true,
+      "before_hash": "e5e2547468af8a16f0516d825bb58f2582790a4f4ed919009acc3d251386fcbf",
+      "after_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982"
+    },
+    "previous": "ac3022c570c4c7473f5fa5c78c02ae22ff93d0d1c389173c866e9a6dcdbc54cf",
+    "hash": "eb52e5c39fca5365010b11a098cc9072aebdee46c8d9d4648d754aaa3ec3eb66"
+  },
+  {
+    "sequence": 61,
+    "ticket": "SYN-012",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "course",
+      "retrieved": "SYN-006",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "eb52e5c39fca5365010b11a098cc9072aebdee46c8d9d4648d754aaa3ec3eb66",
+    "hash": "0a9ef2cd64d7b2c9e594658c4e3c1a1e5c8a6d7ad8fa4d6c34523b738f42c95b"
+  },
+  {
+    "sequence": 62,
+    "ticket": "SYN-012",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-006",
+      "evidence_hash": "e054247b3e2452cc5d8959755237ef17bc559f0a0d7d8e0c245f10abab64560d",
+      "action": "media_ready"
+    },
+    "previous": "0a9ef2cd64d7b2c9e594658c4e3c1a1e5c8a6d7ad8fa4d6c34523b738f42c95b",
+    "hash": "dc4ea476c7c97fdf52289700eef08925238e7644822c9f3267451f26637fb7e9"
+  },
+  {
+    "sequence": 63,
+    "ticket": "SYN-012",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "media_ready",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "dc4ea476c7c97fdf52289700eef08925238e7644822c9f3267451f26637fb7e9",
+    "hash": "6496ac3f273c831a4377674df9aac21bdd487ad930daa7c9519af15c8f025e27"
+  },
+  {
+    "sequence": 64,
+    "ticket": "SYN-012",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-012",
+      "state_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724",
+      "synthetic": true
+    },
+    "previous": "6496ac3f273c831a4377674df9aac21bdd487ad930daa7c9519af15c8f025e27",
+    "hash": "32d36287c10671cf463c8a7182a7a3756140a07b1235a501dff2f350507fc63d"
+  },
+  {
+    "sequence": 65,
+    "ticket": "SYN-012",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "course",
+      "preserved_other_state": true,
+      "before_hash": "532e1a3075225b3517d4b5e633dae84bbae0a345e6f6931b9d23f2249b2d8cad",
+      "after_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724"
+    },
+    "previous": "32d36287c10671cf463c8a7182a7a3756140a07b1235a501dff2f350507fc63d",
+    "hash": "623d1e06baf33a48ecb49a83222ab8614c2cfd541f1e58e744430a3bd5516536"
+  },
+  {
+    "sequence": 66,
+    "ticket": "SYN-013",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "workbook",
+      "retrieved": "SYN-001",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "623d1e06baf33a48ecb49a83222ab8614c2cfd541f1e58e744430a3bd5516536",
+    "hash": "1e9f5022497b0509347cb4a9c96d2a1ac8db4d012038b540cf90c12804653c74"
+  },
+  {
+    "sequence": 67,
+    "ticket": "SYN-013",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-001",
+      "evidence_hash": "e632f69d16b998225f371b30ac602aa06ae45644b56c6328a05abfbe0f5c1454",
+      "action": "save_endpoint"
+    },
+    "previous": "1e9f5022497b0509347cb4a9c96d2a1ac8db4d012038b540cf90c12804653c74",
+    "hash": "5af249025d3301645c0cab26228439463f8e33ed463b1576a5ed7e7e9289612e"
+  },
+  {
+    "sequence": 68,
+    "ticket": "SYN-013",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "save_endpoint",
+      "before": "legacy",
+      "after": "v2",
+      "reused": true
+    },
+    "previous": "5af249025d3301645c0cab26228439463f8e33ed463b1576a5ed7e7e9289612e",
+    "hash": "2b1352c5ac93d06c4813fd90223ba397ec87327c47e321a47e005ffb210d74c7"
+  },
+  {
+    "sequence": 69,
+    "ticket": "SYN-013",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-013",
+      "state_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3",
+      "synthetic": true
+    },
+    "previous": "2b1352c5ac93d06c4813fd90223ba397ec87327c47e321a47e005ffb210d74c7",
+    "hash": "d3d10d19f02ff4805e03f8ac61f11ac879833e32c8e31f0a93a69fe177bf69a5"
+  },
+  {
+    "sequence": 70,
+    "ticket": "SYN-013",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "workbook",
+      "preserved_other_state": true,
+      "before_hash": "8a6cf7601a0653f960d74e36528d020fa1e1ad7d2573b777dbdde239f33db2d5",
+      "after_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3"
+    },
+    "previous": "d3d10d19f02ff4805e03f8ac61f11ac879833e32c8e31f0a93a69fe177bf69a5",
+    "hash": "a40d86df16f84943c5eed678684d739bf115e4bb2da0b016309e99fcffaf62da"
+  },
+  {
+    "sequence": 71,
+    "ticket": "SYN-014",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "checkout",
+      "retrieved": "SYN-002",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "a40d86df16f84943c5eed678684d739bf115e4bb2da0b016309e99fcffaf62da",
+    "hash": "0ed556ade0228fd289db2652a34d29ed14bf52ba84e37fe46c7e1f350281b2f2"
+  },
+  {
+    "sequence": 72,
+    "ticket": "SYN-014",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-002",
+      "evidence_hash": "0ce6b4542b60f062e04395329ee3599940ef42470416710400b1ad0c1ac53695",
+      "action": "idempotency"
+    },
+    "previous": "0ed556ade0228fd289db2652a34d29ed14bf52ba84e37fe46c7e1f350281b2f2",
+    "hash": "3cb70efbba0066fff300528a80ecced1974d9d2cbfd928aadaf52000fcb47f69"
+  },
+  {
+    "sequence": 73,
+    "ticket": "SYN-014",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "idempotency",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "3cb70efbba0066fff300528a80ecced1974d9d2cbfd928aadaf52000fcb47f69",
+    "hash": "83e446d13b70436d21790a060cf581466e63b5abe096660fbf19110473ae521b"
+  },
+  {
+    "sequence": 74,
+    "ticket": "SYN-014",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-014",
+      "state_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111",
+      "synthetic": true
+    },
+    "previous": "83e446d13b70436d21790a060cf581466e63b5abe096660fbf19110473ae521b",
+    "hash": "5e8e744776aff3f11ccddf2ba76254d349916c511b05d2b5df7ad3202f22e04f"
+  },
+  {
+    "sequence": 75,
+    "ticket": "SYN-014",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "checkout",
+      "preserved_other_state": true,
+      "before_hash": "65bd32f02864dd975fa581a5cddfba05421e2a795ab59d4b7468d07b7dac4a74",
+      "after_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111"
+    },
+    "previous": "5e8e744776aff3f11ccddf2ba76254d349916c511b05d2b5df7ad3202f22e04f",
+    "hash": "7891ffe58352ef070eb278a0dd741031ef473d326ee5e4874195403d40e559c9"
+  },
+  {
+    "sequence": 76,
+    "ticket": "SYN-015",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "onboarding",
+      "retrieved": "SYN-003",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "7891ffe58352ef070eb278a0dd741031ef473d326ee5e4874195403d40e559c9",
+    "hash": "4f97c94d9497d96641a0dbadde8e9c395feaed24079f8bb39c07f98b88479ee5"
+  },
+  {
+    "sequence": 77,
+    "ticket": "SYN-015",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-003",
+      "evidence_hash": "4946383107bdc878e16f9280b49cb98afeb662e94b85b942485803deaafacde9",
+      "action": "notification_caught"
+    },
+    "previous": "4f97c94d9497d96641a0dbadde8e9c395feaed24079f8bb39c07f98b88479ee5",
+    "hash": "a06047cc9fd12c7384476a898de02ca5cfecbd8f27ae03fd3075378ee46a8126"
+  },
+  {
+    "sequence": 78,
+    "ticket": "SYN-015",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "notification_caught",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "a06047cc9fd12c7384476a898de02ca5cfecbd8f27ae03fd3075378ee46a8126",
+    "hash": "fd3ec897778116c04b5e126ec53ae3e5cbbfc9b0e1270f1028370df9d5d0f183"
+  },
+  {
+    "sequence": 79,
+    "ticket": "SYN-015",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-015",
+      "state_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d",
+      "synthetic": true
+    },
+    "previous": "fd3ec897778116c04b5e126ec53ae3e5cbbfc9b0e1270f1028370df9d5d0f183",
+    "hash": "043981e7d3743582d651a89def5adf36aa8c36f0e41588b39728fbeddc1e4b4b"
+  },
+  {
+    "sequence": 80,
+    "ticket": "SYN-015",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "onboarding",
+      "preserved_other_state": true,
+      "before_hash": "e6180f2c50e53150a4358cbd06b8c16601a7455d3dfd6a525f8f863334722104",
+      "after_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d"
+    },
+    "previous": "043981e7d3743582d651a89def5adf36aa8c36f0e41588b39728fbeddc1e4b4b",
+    "hash": "2a8eacccf42643c6e3d4e39125bc0ab3fdeda10f97b44792654383a1a9f84ebf"
+  },
+  {
+    "sequence": 81,
+    "ticket": "SYN-016",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "portal",
+      "retrieved": "SYN-004",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "2a8eacccf42643c6e3d4e39125bc0ab3fdeda10f97b44792654383a1a9f84ebf",
+    "hash": "6440179b530bbc31763da187e9b5d37827ffaa64d2f28ac5493beae5ba88fc21"
+  },
+  {
+    "sequence": 82,
+    "ticket": "SYN-016",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-004",
+      "evidence_hash": "48d153a61385f54bcffad264b701924a48176227694f5c6fa1ae24bb503b2b7a",
+      "action": "main_visible"
+    },
+    "previous": "6440179b530bbc31763da187e9b5d37827ffaa64d2f28ac5493beae5ba88fc21",
+    "hash": "679a90d06118886e31f3c05a2ede8ee5f7ef223e0fcd5e7a78124307891aa918"
+  },
+  {
+    "sequence": 83,
+    "ticket": "SYN-016",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "main_visible",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "679a90d06118886e31f3c05a2ede8ee5f7ef223e0fcd5e7a78124307891aa918",
+    "hash": "00bfb4ab45605c6cf2f779415d88d4c7cc281849b3fd799e70b5acff2bf45413"
+  },
+  {
+    "sequence": 84,
+    "ticket": "SYN-016",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-016",
+      "state_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68",
+      "synthetic": true
+    },
+    "previous": "00bfb4ab45605c6cf2f779415d88d4c7cc281849b3fd799e70b5acff2bf45413",
+    "hash": "f007aaacd60247f5dcf2086734269485021f8eda23b89559e7840a7c72f25365"
+  },
+  {
+    "sequence": 85,
+    "ticket": "SYN-016",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "portal",
+      "preserved_other_state": true,
+      "before_hash": "7c28574daf2d095cadeb04ea62b640d95c8565f8598bbff5360cd8ae6c42cc45",
+      "after_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68"
+    },
+    "previous": "f007aaacd60247f5dcf2086734269485021f8eda23b89559e7840a7c72f25365",
+    "hash": "3ac39dc0cd746d1da8b8c30269dbaccc81ed7b0c354b9a649f6196c27823c519"
+  },
+  {
+    "sequence": 86,
+    "ticket": "SYN-017",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "clock",
+      "retrieved": "SYN-005",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "3ac39dc0cd746d1da8b8c30269dbaccc81ed7b0c354b9a649f6196c27823c519",
+    "hash": "dea2cca114f89081f6741eebc6c3d6feaed56a64022802f1faa740e20239a20d"
+  },
+  {
+    "sequence": 87,
+    "ticket": "SYN-017",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-005",
+      "evidence_hash": "583149c098c3ea091ddfb7496bf52e9b83bcad4c1b29401e48c9901fc1dcc2b4",
+      "action": "timezone"
+    },
+    "previous": "dea2cca114f89081f6741eebc6c3d6feaed56a64022802f1faa740e20239a20d",
+    "hash": "4b29ba57239908eaaa2e4cbde0011d7f7d6bf8b5897f62c3ec8651e2490c1dd2"
+  },
+  {
+    "sequence": 88,
+    "ticket": "SYN-017",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "timezone",
+      "before": "UTC",
+      "after": "America/New_York",
+      "reused": true
+    },
+    "previous": "4b29ba57239908eaaa2e4cbde0011d7f7d6bf8b5897f62c3ec8651e2490c1dd2",
+    "hash": "0e3a9203ac1b75929c9054b62ee8a2e84c2ede2d3551184801c14a45fb5a469f"
+  },
+  {
+    "sequence": 89,
+    "ticket": "SYN-017",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-017",
+      "state_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982",
+      "synthetic": true
+    },
+    "previous": "0e3a9203ac1b75929c9054b62ee8a2e84c2ede2d3551184801c14a45fb5a469f",
+    "hash": "13a7ff45c5148a040d94bf1b12625fb41ed848215381216fb1d82ab1aa267a1a"
+  },
+  {
+    "sequence": 90,
+    "ticket": "SYN-017",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "clock",
+      "preserved_other_state": true,
+      "before_hash": "e5e2547468af8a16f0516d825bb58f2582790a4f4ed919009acc3d251386fcbf",
+      "after_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982"
+    },
+    "previous": "13a7ff45c5148a040d94bf1b12625fb41ed848215381216fb1d82ab1aa267a1a",
+    "hash": "03cf5e8fc807d318bb12da74cc3cbf205de07d2b59f0a8ff36b3fb3911a445c7"
+  },
+  {
+    "sequence": 91,
+    "ticket": "SYN-018",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "course",
+      "retrieved": "SYN-006",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "03cf5e8fc807d318bb12da74cc3cbf205de07d2b59f0a8ff36b3fb3911a445c7",
+    "hash": "1ac106ca0d9238d64196d52115a640e5b23d5a3e1deec6833b2e10582a66b4f7"
+  },
+  {
+    "sequence": 92,
+    "ticket": "SYN-018",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-006",
+      "evidence_hash": "e054247b3e2452cc5d8959755237ef17bc559f0a0d7d8e0c245f10abab64560d",
+      "action": "media_ready"
+    },
+    "previous": "1ac106ca0d9238d64196d52115a640e5b23d5a3e1deec6833b2e10582a66b4f7",
+    "hash": "fbf38bc10a75023500e5e85e219985139111cd4a93036ec110b35500889cd90f"
+  },
+  {
+    "sequence": 93,
+    "ticket": "SYN-018",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "media_ready",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "fbf38bc10a75023500e5e85e219985139111cd4a93036ec110b35500889cd90f",
+    "hash": "f59476dbd13acd66665ed11da4a70684fbd9e7d1e0c9accbd1c3463c243fce00"
+  },
+  {
+    "sequence": 94,
+    "ticket": "SYN-018",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-018",
+      "state_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724",
+      "synthetic": true
+    },
+    "previous": "f59476dbd13acd66665ed11da4a70684fbd9e7d1e0c9accbd1c3463c243fce00",
+    "hash": "8344b9425a4bef365df51a797a3beb5b4354ae35872744a2cd44e50cd7b7809a"
+  },
+  {
+    "sequence": 95,
+    "ticket": "SYN-018",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "course",
+      "preserved_other_state": true,
+      "before_hash": "532e1a3075225b3517d4b5e633dae84bbae0a345e6f6931b9d23f2249b2d8cad",
+      "after_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724"
+    },
+    "previous": "8344b9425a4bef365df51a797a3beb5b4354ae35872744a2cd44e50cd7b7809a",
+    "hash": "66a2297fdd8b2213d5cb3fa6f74d46afe60a76da849be54d49a67e5ad26f4086"
+  },
+  {
+    "sequence": 96,
+    "ticket": "SYN-019",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "workbook",
+      "retrieved": "SYN-001",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "66a2297fdd8b2213d5cb3fa6f74d46afe60a76da849be54d49a67e5ad26f4086",
+    "hash": "a664dd8ea081744de954445c40682e8131f2676f8de541baea42b9b1fd647815"
+  },
+  {
+    "sequence": 97,
+    "ticket": "SYN-019",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-001",
+      "evidence_hash": "e632f69d16b998225f371b30ac602aa06ae45644b56c6328a05abfbe0f5c1454",
+      "action": "save_endpoint"
+    },
+    "previous": "a664dd8ea081744de954445c40682e8131f2676f8de541baea42b9b1fd647815",
+    "hash": "0f0b45c2af2b9e2199b4f99855d65d90fae7ce6e2cf7cf13c60a6e18c73aae27"
+  },
+  {
+    "sequence": 98,
+    "ticket": "SYN-019",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "save_endpoint",
+      "before": "legacy",
+      "after": "v2",
+      "reused": true
+    },
+    "previous": "0f0b45c2af2b9e2199b4f99855d65d90fae7ce6e2cf7cf13c60a6e18c73aae27",
+    "hash": "c1c17650d948a385154f3bc37d65aaf92ba2af55b5c9099413a0c042f09561c8"
+  },
+  {
+    "sequence": 99,
+    "ticket": "SYN-019",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-019",
+      "state_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3",
+      "synthetic": true
+    },
+    "previous": "c1c17650d948a385154f3bc37d65aaf92ba2af55b5c9099413a0c042f09561c8",
+    "hash": "624e9d9613155314725e34772ab08cdc1bdefd3d971d33f2e9ce64b0bea8dffc"
+  },
+  {
+    "sequence": 100,
+    "ticket": "SYN-019",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "workbook",
+      "preserved_other_state": true,
+      "before_hash": "8a6cf7601a0653f960d74e36528d020fa1e1ad7d2573b777dbdde239f33db2d5",
+      "after_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3"
+    },
+    "previous": "624e9d9613155314725e34772ab08cdc1bdefd3d971d33f2e9ce64b0bea8dffc",
+    "hash": "2c52d58e951a908679cc1b182732361560d802afb2e8078a29852a8825db2652"
+  },
+  {
+    "sequence": 101,
+    "ticket": "SYN-020",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "checkout",
+      "retrieved": "SYN-002",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "2c52d58e951a908679cc1b182732361560d802afb2e8078a29852a8825db2652",
+    "hash": "ad01eec6fad6f31779c2c86e86480301bf1db7d1cc0c9ad0cca24da34be3d487"
+  },
+  {
+    "sequence": 102,
+    "ticket": "SYN-020",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-002",
+      "evidence_hash": "0ce6b4542b60f062e04395329ee3599940ef42470416710400b1ad0c1ac53695",
+      "action": "idempotency"
+    },
+    "previous": "ad01eec6fad6f31779c2c86e86480301bf1db7d1cc0c9ad0cca24da34be3d487",
+    "hash": "b84ba0a90067032131a63c81a77dc19e812be2ee832a1e06b4545ed4df11f0e2"
+  },
+  {
+    "sequence": 103,
+    "ticket": "SYN-020",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "idempotency",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "b84ba0a90067032131a63c81a77dc19e812be2ee832a1e06b4545ed4df11f0e2",
+    "hash": "0cab718ec698c91e0ec289c425a6d12945da2ea8b88ad1c2a0dec11cb2083097"
+  },
+  {
+    "sequence": 104,
+    "ticket": "SYN-020",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-020",
+      "state_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111",
+      "synthetic": true
+    },
+    "previous": "0cab718ec698c91e0ec289c425a6d12945da2ea8b88ad1c2a0dec11cb2083097",
+    "hash": "0f672becf0d97c0e8e5cf8f36dbc8181cf2b2584e736c7d1809611f91933b025"
+  },
+  {
+    "sequence": 105,
+    "ticket": "SYN-020",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "checkout",
+      "preserved_other_state": true,
+      "before_hash": "65bd32f02864dd975fa581a5cddfba05421e2a795ab59d4b7468d07b7dac4a74",
+      "after_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111"
+    },
+    "previous": "0f672becf0d97c0e8e5cf8f36dbc8181cf2b2584e736c7d1809611f91933b025",
+    "hash": "9ad625b35a967a3252d72ac6e014889812ca1fdadb79a373a296b7e5a70113a0"
+  },
+  {
+    "sequence": 106,
+    "ticket": "SYN-021",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "onboarding",
+      "retrieved": "SYN-003",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "9ad625b35a967a3252d72ac6e014889812ca1fdadb79a373a296b7e5a70113a0",
+    "hash": "59f1738afb7fe73dd7aded0da7b4da091539f8ff34dada76ef2b311af4e5d66f"
+  },
+  {
+    "sequence": 107,
+    "ticket": "SYN-021",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-003",
+      "evidence_hash": "4946383107bdc878e16f9280b49cb98afeb662e94b85b942485803deaafacde9",
+      "action": "notification_caught"
+    },
+    "previous": "59f1738afb7fe73dd7aded0da7b4da091539f8ff34dada76ef2b311af4e5d66f",
+    "hash": "ee6f7c7391e0e6883dc03eddf9da34bb9aac6b5a8acca51c0e29008f32750a0e"
+  },
+  {
+    "sequence": 108,
+    "ticket": "SYN-021",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "notification_caught",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "ee6f7c7391e0e6883dc03eddf9da34bb9aac6b5a8acca51c0e29008f32750a0e",
+    "hash": "4b6378e9c30e6d849a2667b8d9081e692bf07d9a9142310a50b947593048929e"
+  },
+  {
+    "sequence": 109,
+    "ticket": "SYN-021",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-021",
+      "state_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d",
+      "synthetic": true
+    },
+    "previous": "4b6378e9c30e6d849a2667b8d9081e692bf07d9a9142310a50b947593048929e",
+    "hash": "45675202cc7377b8e2d1dda53b5af7331c03636451d8cf0de805d98f91959335"
+  },
+  {
+    "sequence": 110,
+    "ticket": "SYN-021",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "onboarding",
+      "preserved_other_state": true,
+      "before_hash": "e6180f2c50e53150a4358cbd06b8c16601a7455d3dfd6a525f8f863334722104",
+      "after_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d"
+    },
+    "previous": "45675202cc7377b8e2d1dda53b5af7331c03636451d8cf0de805d98f91959335",
+    "hash": "02d87018181fa36985f7f54243402f57f1560bbca34a9f7a86394c107f061aa3"
+  },
+  {
+    "sequence": 111,
+    "ticket": "SYN-022",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "portal",
+      "retrieved": "SYN-004",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "02d87018181fa36985f7f54243402f57f1560bbca34a9f7a86394c107f061aa3",
+    "hash": "d6b40f13aacf3c997183287c3565a10e6c6f149925e8a66949ee32e52402239d"
+  },
+  {
+    "sequence": 112,
+    "ticket": "SYN-022",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-004",
+      "evidence_hash": "48d153a61385f54bcffad264b701924a48176227694f5c6fa1ae24bb503b2b7a",
+      "action": "main_visible"
+    },
+    "previous": "d6b40f13aacf3c997183287c3565a10e6c6f149925e8a66949ee32e52402239d",
+    "hash": "8c04c0975ec8735ab4be4a7fee5621933d39e71388a03db0e0eb1c0db0e086b9"
+  },
+  {
+    "sequence": 113,
+    "ticket": "SYN-022",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "main_visible",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "8c04c0975ec8735ab4be4a7fee5621933d39e71388a03db0e0eb1c0db0e086b9",
+    "hash": "9cf46aef575965552aac77cc4e78a77948203a20fda872d5059c6276fa2a5ef6"
+  },
+  {
+    "sequence": 114,
+    "ticket": "SYN-022",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-022",
+      "state_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68",
+      "synthetic": true
+    },
+    "previous": "9cf46aef575965552aac77cc4e78a77948203a20fda872d5059c6276fa2a5ef6",
+    "hash": "940b541e61de180e4cffbfcd2d44513f5cc51c8ab3d71cf036f8225f7d3d5e64"
+  },
+  {
+    "sequence": 115,
+    "ticket": "SYN-022",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "portal",
+      "preserved_other_state": true,
+      "before_hash": "7c28574daf2d095cadeb04ea62b640d95c8565f8598bbff5360cd8ae6c42cc45",
+      "after_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68"
+    },
+    "previous": "940b541e61de180e4cffbfcd2d44513f5cc51c8ab3d71cf036f8225f7d3d5e64",
+    "hash": "0f81498a73d5e866145ff0e4dee55c5967d17900d9fc8c119a83262efe3ff988"
+  },
+  {
+    "sequence": 116,
+    "ticket": "SYN-023",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "clock",
+      "retrieved": "SYN-005",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "0f81498a73d5e866145ff0e4dee55c5967d17900d9fc8c119a83262efe3ff988",
+    "hash": "6bc893bf19f06929ad1ef6ee014509550409e9ecaa95e468c0ff5800abbadf43"
+  },
+  {
+    "sequence": 117,
+    "ticket": "SYN-023",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-005",
+      "evidence_hash": "583149c098c3ea091ddfb7496bf52e9b83bcad4c1b29401e48c9901fc1dcc2b4",
+      "action": "timezone"
+    },
+    "previous": "6bc893bf19f06929ad1ef6ee014509550409e9ecaa95e468c0ff5800abbadf43",
+    "hash": "3d456b3d34d68f69cf3aed051982a7fe8296e921d7b96becb2f354ab2da98134"
+  },
+  {
+    "sequence": 118,
+    "ticket": "SYN-023",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "timezone",
+      "before": "UTC",
+      "after": "America/New_York",
+      "reused": true
+    },
+    "previous": "3d456b3d34d68f69cf3aed051982a7fe8296e921d7b96becb2f354ab2da98134",
+    "hash": "44ac6859f2c93a4fc527b28d0772dce4dc382e0e3ff95160466cac14d73e318d"
+  },
+  {
+    "sequence": 119,
+    "ticket": "SYN-023",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-023",
+      "state_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982",
+      "synthetic": true
+    },
+    "previous": "44ac6859f2c93a4fc527b28d0772dce4dc382e0e3ff95160466cac14d73e318d",
+    "hash": "b9afd5e1457312537dc1fd7b0a67d146f8a776432019b5a0cbc12df514a0c1b6"
+  },
+  {
+    "sequence": 120,
+    "ticket": "SYN-023",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "clock",
+      "preserved_other_state": true,
+      "before_hash": "e5e2547468af8a16f0516d825bb58f2582790a4f4ed919009acc3d251386fcbf",
+      "after_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982"
+    },
+    "previous": "b9afd5e1457312537dc1fd7b0a67d146f8a776432019b5a0cbc12df514a0c1b6",
+    "hash": "d1e1217addfffa6a88c77637058ddc1c1f1edbf2d30318dd48e4b5d2729fe5c4"
+  },
+  {
+    "sequence": 121,
+    "ticket": "SYN-024",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "course",
+      "retrieved": "SYN-006",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "d1e1217addfffa6a88c77637058ddc1c1f1edbf2d30318dd48e4b5d2729fe5c4",
+    "hash": "3511f1355a9fb2de4dd0ebbeaa98e912da5c290559ad206d4ac60f6c297cb710"
+  },
+  {
+    "sequence": 122,
+    "ticket": "SYN-024",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-006",
+      "evidence_hash": "e054247b3e2452cc5d8959755237ef17bc559f0a0d7d8e0c245f10abab64560d",
+      "action": "media_ready"
+    },
+    "previous": "3511f1355a9fb2de4dd0ebbeaa98e912da5c290559ad206d4ac60f6c297cb710",
+    "hash": "cd79890dc2b6c2452b898579a23722d3c1a5c6ee60b0d88c775eeacd7e9cf92d"
+  },
+  {
+    "sequence": 123,
+    "ticket": "SYN-024",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "media_ready",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "cd79890dc2b6c2452b898579a23722d3c1a5c6ee60b0d88c775eeacd7e9cf92d",
+    "hash": "882f5a1eca09385a5afe23ac471acb6af9bf000baba1a01e0ae243e804ebebf4"
+  },
+  {
+    "sequence": 124,
+    "ticket": "SYN-024",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-024",
+      "state_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724",
+      "synthetic": true
+    },
+    "previous": "882f5a1eca09385a5afe23ac471acb6af9bf000baba1a01e0ae243e804ebebf4",
+    "hash": "30d6b78143842785fb9a7cb836cc899a8826a3b2832591546c06b78271d3dab3"
+  },
+  {
+    "sequence": 125,
+    "ticket": "SYN-024",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "course",
+      "preserved_other_state": true,
+      "before_hash": "532e1a3075225b3517d4b5e633dae84bbae0a345e6f6931b9d23f2249b2d8cad",
+      "after_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724"
+    },
+    "previous": "30d6b78143842785fb9a7cb836cc899a8826a3b2832591546c06b78271d3dab3",
+    "hash": "8fda77a6b234587566e8dbd15162c2181544136d7c64a56c6bc48d488c88857b"
+  },
+  {
+    "sequence": 126,
+    "ticket": "SYN-025",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "workbook",
+      "retrieved": "SYN-001",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "8fda77a6b234587566e8dbd15162c2181544136d7c64a56c6bc48d488c88857b",
+    "hash": "aa209c924514e60e77ee3e1256d83e10ac6ce2d66c3bfd0a447791ca54656aa9"
+  },
+  {
+    "sequence": 127,
+    "ticket": "SYN-025",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-001",
+      "evidence_hash": "e632f69d16b998225f371b30ac602aa06ae45644b56c6328a05abfbe0f5c1454",
+      "action": "save_endpoint"
+    },
+    "previous": "aa209c924514e60e77ee3e1256d83e10ac6ce2d66c3bfd0a447791ca54656aa9",
+    "hash": "450e0478d7ea13fb7f657f9c6868449a40b581584cf9c31419cd9c6ab4f5394f"
+  },
+  {
+    "sequence": 128,
+    "ticket": "SYN-025",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "save_endpoint",
+      "before": "legacy",
+      "after": "v2",
+      "reused": true
+    },
+    "previous": "450e0478d7ea13fb7f657f9c6868449a40b581584cf9c31419cd9c6ab4f5394f",
+    "hash": "2c7714a20eb570a7978896f37f0a98d4905dda75f4f65e64f4812186ff9c08fa"
+  },
+  {
+    "sequence": 129,
+    "ticket": "SYN-025",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-025",
+      "state_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3",
+      "synthetic": true
+    },
+    "previous": "2c7714a20eb570a7978896f37f0a98d4905dda75f4f65e64f4812186ff9c08fa",
+    "hash": "c667b2a71fc7b8d5ea4a14e9fa6ad87ffbc09d3315e3d29fba6b3175fe25d044"
+  },
+  {
+    "sequence": 130,
+    "ticket": "SYN-025",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "workbook",
+      "preserved_other_state": true,
+      "before_hash": "8a6cf7601a0653f960d74e36528d020fa1e1ad7d2573b777dbdde239f33db2d5",
+      "after_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3"
+    },
+    "previous": "c667b2a71fc7b8d5ea4a14e9fa6ad87ffbc09d3315e3d29fba6b3175fe25d044",
+    "hash": "2b61ce61e2323ab7ec9aa8cfb7ed5d60ba748f47614b6251d4252c9adfe94544"
+  },
+  {
+    "sequence": 131,
+    "ticket": "SYN-026",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "checkout",
+      "retrieved": "SYN-002",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "2b61ce61e2323ab7ec9aa8cfb7ed5d60ba748f47614b6251d4252c9adfe94544",
+    "hash": "1d12aee30ef63e0efbda7b7af1b6f5ecb784e44d937b1b55cac94ff41293f312"
+  },
+  {
+    "sequence": 132,
+    "ticket": "SYN-026",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-002",
+      "evidence_hash": "0ce6b4542b60f062e04395329ee3599940ef42470416710400b1ad0c1ac53695",
+      "action": "idempotency"
+    },
+    "previous": "1d12aee30ef63e0efbda7b7af1b6f5ecb784e44d937b1b55cac94ff41293f312",
+    "hash": "70a0720e8a157f3722a5e640e8e64ab669517d834c361d7ffa9e5f5c18932a6d"
+  },
+  {
+    "sequence": 133,
+    "ticket": "SYN-026",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "idempotency",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "70a0720e8a157f3722a5e640e8e64ab669517d834c361d7ffa9e5f5c18932a6d",
+    "hash": "95deca9e13668f984efc41337c465e49ed99440c980088d4e03ca43549be31ed"
+  },
+  {
+    "sequence": 134,
+    "ticket": "SYN-026",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-026",
+      "state_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111",
+      "synthetic": true
+    },
+    "previous": "95deca9e13668f984efc41337c465e49ed99440c980088d4e03ca43549be31ed",
+    "hash": "802a31d5d8f9ab8aeb6e298363e972b6193bd8d1c257604483ab6c9082430eb5"
+  },
+  {
+    "sequence": 135,
+    "ticket": "SYN-026",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "checkout",
+      "preserved_other_state": true,
+      "before_hash": "65bd32f02864dd975fa581a5cddfba05421e2a795ab59d4b7468d07b7dac4a74",
+      "after_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111"
+    },
+    "previous": "802a31d5d8f9ab8aeb6e298363e972b6193bd8d1c257604483ab6c9082430eb5",
+    "hash": "18c2c0ba11e7a855fd82eef1bb6c653333328500a6414605287bdd1424b54ade"
+  },
+  {
+    "sequence": 136,
+    "ticket": "SYN-027",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "onboarding",
+      "retrieved": "SYN-003",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "18c2c0ba11e7a855fd82eef1bb6c653333328500a6414605287bdd1424b54ade",
+    "hash": "9373f768e44bbebdf79abf2f9e6c5918b888b35c2d424fb8600bd946e3be1009"
+  },
+  {
+    "sequence": 137,
+    "ticket": "SYN-027",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-003",
+      "evidence_hash": "4946383107bdc878e16f9280b49cb98afeb662e94b85b942485803deaafacde9",
+      "action": "notification_caught"
+    },
+    "previous": "9373f768e44bbebdf79abf2f9e6c5918b888b35c2d424fb8600bd946e3be1009",
+    "hash": "fa69dfa5415700d3276a2a52270b980122ac146efd70b4580a2eecfe62301c59"
+  },
+  {
+    "sequence": 138,
+    "ticket": "SYN-027",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "notification_caught",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "fa69dfa5415700d3276a2a52270b980122ac146efd70b4580a2eecfe62301c59",
+    "hash": "d04b270c37060a4dfd6fc0a4de1fa337bad7ac17d6d080f38c562a84f794b528"
+  },
+  {
+    "sequence": 139,
+    "ticket": "SYN-027",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-027",
+      "state_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d",
+      "synthetic": true
+    },
+    "previous": "d04b270c37060a4dfd6fc0a4de1fa337bad7ac17d6d080f38c562a84f794b528",
+    "hash": "f1898f6f4c3ac0d1580fe13840f6bd6aa96a2d25e5a531591434633c47c71b4c"
+  },
+  {
+    "sequence": 140,
+    "ticket": "SYN-027",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "onboarding",
+      "preserved_other_state": true,
+      "before_hash": "e6180f2c50e53150a4358cbd06b8c16601a7455d3dfd6a525f8f863334722104",
+      "after_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d"
+    },
+    "previous": "f1898f6f4c3ac0d1580fe13840f6bd6aa96a2d25e5a531591434633c47c71b4c",
+    "hash": "5987d462c031d8af7d6663848cacbe453a62f73b981d9dc976984d80593db9c4"
+  },
+  {
+    "sequence": 141,
+    "ticket": "SYN-028",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "portal",
+      "retrieved": "SYN-004",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "5987d462c031d8af7d6663848cacbe453a62f73b981d9dc976984d80593db9c4",
+    "hash": "af1c5ae857c11dcc2e9a06e191d94100d3fb184f0b961d7f36c197476f54ba9c"
+  },
+  {
+    "sequence": 142,
+    "ticket": "SYN-028",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-004",
+      "evidence_hash": "48d153a61385f54bcffad264b701924a48176227694f5c6fa1ae24bb503b2b7a",
+      "action": "main_visible"
+    },
+    "previous": "af1c5ae857c11dcc2e9a06e191d94100d3fb184f0b961d7f36c197476f54ba9c",
+    "hash": "753a06b0cab56d5fb233c8c867cf7666dd984d719cd1462f22e0b8570fdeab95"
+  },
+  {
+    "sequence": 143,
+    "ticket": "SYN-028",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "main_visible",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "753a06b0cab56d5fb233c8c867cf7666dd984d719cd1462f22e0b8570fdeab95",
+    "hash": "ee28d99a158253c04011c444b3ff17dae8dd26525fd208be7168da8566d2fa43"
+  },
+  {
+    "sequence": 144,
+    "ticket": "SYN-028",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-028",
+      "state_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68",
+      "synthetic": true
+    },
+    "previous": "ee28d99a158253c04011c444b3ff17dae8dd26525fd208be7168da8566d2fa43",
+    "hash": "f567f7b44267fdf4106d48225106648ab69ae1a50d23ba3884181cb223aaec8c"
+  },
+  {
+    "sequence": 145,
+    "ticket": "SYN-028",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "portal",
+      "preserved_other_state": true,
+      "before_hash": "7c28574daf2d095cadeb04ea62b640d95c8565f8598bbff5360cd8ae6c42cc45",
+      "after_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68"
+    },
+    "previous": "f567f7b44267fdf4106d48225106648ab69ae1a50d23ba3884181cb223aaec8c",
+    "hash": "83746a5812abe4d67838a959b953e9ebd60be93ca7c3d6eb8fc8abdb8d9681b9"
+  },
+  {
+    "sequence": 146,
+    "ticket": "SYN-029",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "clock",
+      "retrieved": "SYN-005",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "83746a5812abe4d67838a959b953e9ebd60be93ca7c3d6eb8fc8abdb8d9681b9",
+    "hash": "0aa3e266ffbaca664b999507b0d5c8568ce2511d8414ba3984ba393050bf2b97"
+  },
+  {
+    "sequence": 147,
+    "ticket": "SYN-029",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-005",
+      "evidence_hash": "583149c098c3ea091ddfb7496bf52e9b83bcad4c1b29401e48c9901fc1dcc2b4",
+      "action": "timezone"
+    },
+    "previous": "0aa3e266ffbaca664b999507b0d5c8568ce2511d8414ba3984ba393050bf2b97",
+    "hash": "62985cfc25e463386da6a34a37f1a47ecfb4d000e04d20668222b424a55df0c0"
+  },
+  {
+    "sequence": 148,
+    "ticket": "SYN-029",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "timezone",
+      "before": "UTC",
+      "after": "America/New_York",
+      "reused": true
+    },
+    "previous": "62985cfc25e463386da6a34a37f1a47ecfb4d000e04d20668222b424a55df0c0",
+    "hash": "23f0acf0036f8b809dad7a9070368119373539a00b41e49e69a1cd192c39da82"
+  },
+  {
+    "sequence": 149,
+    "ticket": "SYN-029",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-029",
+      "state_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982",
+      "synthetic": true
+    },
+    "previous": "23f0acf0036f8b809dad7a9070368119373539a00b41e49e69a1cd192c39da82",
+    "hash": "129921b1177903c8d67917ac7741381e82dc7769275f59efe5475a6ee24c31c5"
+  },
+  {
+    "sequence": 150,
+    "ticket": "SYN-029",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "clock",
+      "preserved_other_state": true,
+      "before_hash": "e5e2547468af8a16f0516d825bb58f2582790a4f4ed919009acc3d251386fcbf",
+      "after_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982"
+    },
+    "previous": "129921b1177903c8d67917ac7741381e82dc7769275f59efe5475a6ee24c31c5",
+    "hash": "0170ec0a09c16b72bf16a63502d8cb74821c288aa8535788422208501d0ae5d2"
+  },
+  {
+    "sequence": 151,
+    "ticket": "SYN-030",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "course",
+      "retrieved": "SYN-006",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "0170ec0a09c16b72bf16a63502d8cb74821c288aa8535788422208501d0ae5d2",
+    "hash": "de50dd6ca39f7d7ff13de3680a8d9d86658c7675159d70c0b9e20d7ffda20594"
+  },
+  {
+    "sequence": 152,
+    "ticket": "SYN-030",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-006",
+      "evidence_hash": "e054247b3e2452cc5d8959755237ef17bc559f0a0d7d8e0c245f10abab64560d",
+      "action": "media_ready"
+    },
+    "previous": "de50dd6ca39f7d7ff13de3680a8d9d86658c7675159d70c0b9e20d7ffda20594",
+    "hash": "1d66770171bae4738e8576cf252d83f662eac788cbab2ddb8ff5dcfc068cb3cc"
+  },
+  {
+    "sequence": 153,
+    "ticket": "SYN-030",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "media_ready",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "1d66770171bae4738e8576cf252d83f662eac788cbab2ddb8ff5dcfc068cb3cc",
+    "hash": "88c5dce6172773fae27baf17a04834672f5d94de5c6aaf82af78593e917ad972"
+  },
+  {
+    "sequence": 154,
+    "ticket": "SYN-030",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-030",
+      "state_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724",
+      "synthetic": true
+    },
+    "previous": "88c5dce6172773fae27baf17a04834672f5d94de5c6aaf82af78593e917ad972",
+    "hash": "35395e594f8a8dee359f52c60ad5579a9071918e95dc9bbecf015b36ad73831d"
+  },
+  {
+    "sequence": 155,
+    "ticket": "SYN-030",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "course",
+      "preserved_other_state": true,
+      "before_hash": "532e1a3075225b3517d4b5e633dae84bbae0a345e6f6931b9d23f2249b2d8cad",
+      "after_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724"
+    },
+    "previous": "35395e594f8a8dee359f52c60ad5579a9071918e95dc9bbecf015b36ad73831d",
+    "hash": "776935c1c4e1daf2aae216183237e178188fcded0bc29dc6d37630c4b5686efb"
+  },
+  {
+    "sequence": 156,
+    "ticket": "SYN-031",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "workbook",
+      "retrieved": "SYN-001",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "776935c1c4e1daf2aae216183237e178188fcded0bc29dc6d37630c4b5686efb",
+    "hash": "3c29ad878cf858bbe852c8595480761083aa53f0da329ee56ed041c931b0d26b"
+  },
+  {
+    "sequence": 157,
+    "ticket": "SYN-031",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-001",
+      "evidence_hash": "e632f69d16b998225f371b30ac602aa06ae45644b56c6328a05abfbe0f5c1454",
+      "action": "save_endpoint"
+    },
+    "previous": "3c29ad878cf858bbe852c8595480761083aa53f0da329ee56ed041c931b0d26b",
+    "hash": "27df348f29c60da473c54908d53e5fa0c25cd65b1e74d4d3270d79450a0c4f48"
+  },
+  {
+    "sequence": 158,
+    "ticket": "SYN-031",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "save_endpoint",
+      "before": "legacy",
+      "after": "v2",
+      "reused": true
+    },
+    "previous": "27df348f29c60da473c54908d53e5fa0c25cd65b1e74d4d3270d79450a0c4f48",
+    "hash": "8089c167caa356cd2e5eb84bdea64c9d5bfb607a822da16953ffd12df9efc4e1"
+  },
+  {
+    "sequence": 159,
+    "ticket": "SYN-031",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-031",
+      "state_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3",
+      "synthetic": true
+    },
+    "previous": "8089c167caa356cd2e5eb84bdea64c9d5bfb607a822da16953ffd12df9efc4e1",
+    "hash": "78c045a0e560bf99863a9642bf5fdaa99f0da99f326ff2511d9d4a32a23e07ea"
+  },
+  {
+    "sequence": 160,
+    "ticket": "SYN-031",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "workbook",
+      "preserved_other_state": true,
+      "before_hash": "8a6cf7601a0653f960d74e36528d020fa1e1ad7d2573b777dbdde239f33db2d5",
+      "after_hash": "2ddb3c45eb53ac72ea9b3e97091570b3b3c1fd31662ba5ff709410310ed434e3"
+    },
+    "previous": "78c045a0e560bf99863a9642bf5fdaa99f0da99f326ff2511d9d4a32a23e07ea",
+    "hash": "081d990329093bda1dbd8ab747de64f6285bf8741166c1c9b2e9d11f208139af"
+  },
+  {
+    "sequence": 161,
+    "ticket": "SYN-032",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "checkout",
+      "retrieved": "SYN-002",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "081d990329093bda1dbd8ab747de64f6285bf8741166c1c9b2e9d11f208139af",
+    "hash": "fca310063119f487b4a33a71416f5624f1fb05551be323f560511b4541243002"
+  },
+  {
+    "sequence": 162,
+    "ticket": "SYN-032",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-002",
+      "evidence_hash": "0ce6b4542b60f062e04395329ee3599940ef42470416710400b1ad0c1ac53695",
+      "action": "idempotency"
+    },
+    "previous": "fca310063119f487b4a33a71416f5624f1fb05551be323f560511b4541243002",
+    "hash": "caf0fb510e64281ab3abe6db415522442675a39afda0d87f074a596abe4c6d7b"
+  },
+  {
+    "sequence": 163,
+    "ticket": "SYN-032",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "idempotency",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "caf0fb510e64281ab3abe6db415522442675a39afda0d87f074a596abe4c6d7b",
+    "hash": "2e04efb203fa11c2ac7c3bb55a4395ff372ed8507cba6bd8544abf981384c5fe"
+  },
+  {
+    "sequence": 164,
+    "ticket": "SYN-032",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-032",
+      "state_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111",
+      "synthetic": true
+    },
+    "previous": "2e04efb203fa11c2ac7c3bb55a4395ff372ed8507cba6bd8544abf981384c5fe",
+    "hash": "5c317c5c97250834584ccf6b25bb604c2c2a02c421cdbc8c34dd3fa6abb172fa"
+  },
+  {
+    "sequence": 165,
+    "ticket": "SYN-032",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "checkout",
+      "preserved_other_state": true,
+      "before_hash": "65bd32f02864dd975fa581a5cddfba05421e2a795ab59d4b7468d07b7dac4a74",
+      "after_hash": "c54f077c223b83a5cc3abcde922af7e8c9990bd55309d79f39797287e41c8111"
+    },
+    "previous": "5c317c5c97250834584ccf6b25bb604c2c2a02c421cdbc8c34dd3fa6abb172fa",
+    "hash": "ff0d8014d470cc4866bce4ed6f6c2f12f424dd66a59d27c66356e5fdcc7c7330"
+  },
+  {
+    "sequence": 166,
+    "ticket": "SYN-033",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "onboarding",
+      "retrieved": "SYN-003",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "ff0d8014d470cc4866bce4ed6f6c2f12f424dd66a59d27c66356e5fdcc7c7330",
+    "hash": "94d17e35453fac76062b98998d53557adcc60deef1d02ad74b26e45cd191f28c"
+  },
+  {
+    "sequence": 167,
+    "ticket": "SYN-033",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-003",
+      "evidence_hash": "4946383107bdc878e16f9280b49cb98afeb662e94b85b942485803deaafacde9",
+      "action": "notification_caught"
+    },
+    "previous": "94d17e35453fac76062b98998d53557adcc60deef1d02ad74b26e45cd191f28c",
+    "hash": "8aa24267ee6d8a1bbce7fe40a5df427cfcf851c96b30ba854ba78a6c1c9b4f62"
+  },
+  {
+    "sequence": 168,
+    "ticket": "SYN-033",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "notification_caught",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "8aa24267ee6d8a1bbce7fe40a5df427cfcf851c96b30ba854ba78a6c1c9b4f62",
+    "hash": "927e0791263b9b8e367112b0b19cff55f378e0888ddcc834cf232e199e5456d9"
+  },
+  {
+    "sequence": 169,
+    "ticket": "SYN-033",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-033",
+      "state_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d",
+      "synthetic": true
+    },
+    "previous": "927e0791263b9b8e367112b0b19cff55f378e0888ddcc834cf232e199e5456d9",
+    "hash": "5f03c209e37916f2297a9a5212721f2aae26e21cc02771f109d6e658f0565c8a"
+  },
+  {
+    "sequence": 170,
+    "ticket": "SYN-033",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "onboarding",
+      "preserved_other_state": true,
+      "before_hash": "e6180f2c50e53150a4358cbd06b8c16601a7455d3dfd6a525f8f863334722104",
+      "after_hash": "408bc6ffeecb65793094fd1ec7ab4836614dfe93800ec39a0aa1adacdb7a720d"
+    },
+    "previous": "5f03c209e37916f2297a9a5212721f2aae26e21cc02771f109d6e658f0565c8a",
+    "hash": "1696765449aeeddc999a6ec4e217991f03519c9c9fa7c9f7bf3bafe8b71abd44"
+  },
+  {
+    "sequence": 171,
+    "ticket": "SYN-034",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "portal",
+      "retrieved": "SYN-004",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "1696765449aeeddc999a6ec4e217991f03519c9c9fa7c9f7bf3bafe8b71abd44",
+    "hash": "7f7f9d7a114ca6e9f9e31ab5b4f4fef5c129f3ffd962f6f99bfd7a7e01555518"
+  },
+  {
+    "sequence": 172,
+    "ticket": "SYN-034",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-004",
+      "evidence_hash": "48d153a61385f54bcffad264b701924a48176227694f5c6fa1ae24bb503b2b7a",
+      "action": "main_visible"
+    },
+    "previous": "7f7f9d7a114ca6e9f9e31ab5b4f4fef5c129f3ffd962f6f99bfd7a7e01555518",
+    "hash": "17ff2016f18454b8003623b64a4776aa7200b594957de578fe5dd9b07488aa3c"
+  },
+  {
+    "sequence": 173,
+    "ticket": "SYN-034",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "main_visible",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "17ff2016f18454b8003623b64a4776aa7200b594957de578fe5dd9b07488aa3c",
+    "hash": "a203eda536f69a976dd9691c73be01a2e2c7f1bdb5fb034e635f7bc8d6520af2"
+  },
+  {
+    "sequence": 174,
+    "ticket": "SYN-034",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-034",
+      "state_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68",
+      "synthetic": true
+    },
+    "previous": "a203eda536f69a976dd9691c73be01a2e2c7f1bdb5fb034e635f7bc8d6520af2",
+    "hash": "7afa3af65b43f023ab18acaa98b518bc5474395e7cde5ef2ba92f1cb96be15e7"
+  },
+  {
+    "sequence": 175,
+    "ticket": "SYN-034",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "portal",
+      "preserved_other_state": true,
+      "before_hash": "7c28574daf2d095cadeb04ea62b640d95c8565f8598bbff5360cd8ae6c42cc45",
+      "after_hash": "3d45f71fee1e31a14d748599ebd4f491c164498667f54c8715aff00936184e68"
+    },
+    "previous": "7afa3af65b43f023ab18acaa98b518bc5474395e7cde5ef2ba92f1cb96be15e7",
+    "hash": "90aeccb19b5d249e8f37dc9b98888119594c193ae0447a01c4d2f8f27b770d5e"
+  },
+  {
+    "sequence": 176,
+    "ticket": "SYN-035",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-0",
+      "service": "clock",
+      "retrieved": "SYN-005",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-0"
+      }
+    },
+    "previous": "90aeccb19b5d249e8f37dc9b98888119594c193ae0447a01c4d2f8f27b770d5e",
+    "hash": "f61bfddb9da48cdbfd4a217b16c2923829fc81d1f1fcc45628560aca31f16b8b"
+  },
+  {
+    "sequence": 177,
+    "ticket": "SYN-035",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-005",
+      "evidence_hash": "583149c098c3ea091ddfb7496bf52e9b83bcad4c1b29401e48c9901fc1dcc2b4",
+      "action": "timezone"
+    },
+    "previous": "f61bfddb9da48cdbfd4a217b16c2923829fc81d1f1fcc45628560aca31f16b8b",
+    "hash": "6bf8c1251a73819c621ed0433213d281d0d1528ba60c6bd1483ee057a7f1e460"
+  },
+  {
+    "sequence": 178,
+    "ticket": "SYN-035",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "timezone",
+      "before": "UTC",
+      "after": "America/New_York",
+      "reused": true
+    },
+    "previous": "6bf8c1251a73819c621ed0433213d281d0d1528ba60c6bd1483ee057a7f1e460",
+    "hash": "6ddfc118824ea402a47844191fea19f5fd0bd03b275f176209d1296c9819f66f"
+  },
+  {
+    "sequence": 179,
+    "ticket": "SYN-035",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-035",
+      "state_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982",
+      "synthetic": true
+    },
+    "previous": "6ddfc118824ea402a47844191fea19f5fd0bd03b275f176209d1296c9819f66f",
+    "hash": "8d473b326cd705ee072b7e578a36efe3880e51f150a89728b05159a5c94c2533"
+  },
+  {
+    "sequence": 180,
+    "ticket": "SYN-035",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "clock",
+      "preserved_other_state": true,
+      "before_hash": "e5e2547468af8a16f0516d825bb58f2582790a4f4ed919009acc3d251386fcbf",
+      "after_hash": "f337881bbf484578484d6fbddca4cd65d93aada461836eec85ff044b561da982"
+    },
+    "previous": "8d473b326cd705ee072b7e578a36efe3880e51f150a89728b05159a5c94c2533",
+    "hash": "f2090185c0e7b0d5a2f1df9ba731a7fd333b2a0c73effe7c5c9ca5086a725de2"
+  },
+  {
+    "sequence": 181,
+    "ticket": "SYN-036",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "context-search",
+    "details": {
+      "session": "ELLIE-session-1",
+      "service": "course",
+      "retrieved": "SYN-006",
+      "accepted": true,
+      "receipt": {
+        "backend": "local-contract-double",
+        "reader": "ELLIE-session-1"
+      }
+    },
+    "previous": "f2090185c0e7b0d5a2f1df9ba731a7fd333b2a0c73effe7c5c9ca5086a725de2",
+    "hash": "997f82e07087b2d64a61331216cd3ef1224407cb7f846d2356c0cd0ac1c07e27"
+  },
+  {
+    "sequence": 182,
+    "ticket": "SYN-036",
+    "agent": "ELLIE",
+    "role": "check",
+    "event": "handoff",
+    "details": {
+      "to": "PARIS",
+      "memory_writer": "PARIS",
+      "source_ticket": "SYN-006",
+      "evidence_hash": "e054247b3e2452cc5d8959755237ef17bc559f0a0d7d8e0c245f10abab64560d",
+      "action": "media_ready"
+    },
+    "previous": "997f82e07087b2d64a61331216cd3ef1224407cb7f846d2356c0cd0ac1c07e27",
+    "hash": "e7caa27b5d5cda49c19f3a83dba3441b8a83843b5bf2bd7a8cff8bcd5fce7033"
+  },
+  {
+    "sequence": 183,
+    "ticket": "SYN-036",
+    "agent": "PARIS",
+    "role": "repair",
+    "event": "apply",
+    "details": {
+      "field": "media_ready",
+      "before": false,
+      "after": true,
+      "reused": true
+    },
+    "previous": "e7caa27b5d5cda49c19f3a83dba3441b8a83843b5bf2bd7a8cff8bcd5fce7033",
+    "hash": "ebbf9ec61aaa6df8e84d21a32a74d7d97cccf8eea00176a7c595dd07d4c99804"
+  },
+  {
+    "sequence": 184,
+    "ticket": "SYN-036",
+    "agent": "LIZZY",
+    "role": "produce",
+    "event": "artifact",
+    "details": {
+      "ticket": "SYN-036",
+      "state_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724",
+      "synthetic": true
+    },
+    "previous": "ebbf9ec61aaa6df8e84d21a32a74d7d97cccf8eea00176a7c595dd07d4c99804",
+    "hash": "3d3e86b5086b5f67bd673a653c31ae333c8f7f4da569f3f14e9615a24f82e83e"
+  },
+  {
+    "sequence": 185,
+    "ticket": "SYN-036",
+    "agent": "ZORA",
+    "role": "verify",
+    "event": "behavioral-verdict",
+    "details": {
+      "pass": true,
+      "behavior_checked": "course",
+      "preserved_other_state": true,
+      "before_hash": "532e1a3075225b3517d4b5e633dae84bbae0a345e6f6931b9d23f2249b2d8cad",
+      "after_hash": "3fc723540deef13cafcc17e5cf9c4c38a7d1c40fc28b74dfa9dfadd309c1d724"
+    },
+    "previous": "3d3e86b5086b5f67bd673a653c31ae333c8f7f4da569f3f14e9615a24f82e83e",
+    "hash": "1b03d9a7ec0a7bd372efe3e8e039e17dd842587528b1e539ad517e575009d9d1"
+  }
+]

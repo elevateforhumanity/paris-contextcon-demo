@@ -1,0 +1,129 @@
+{
+  "format": "captioned evidence walkthrough; no audio",
+  "duration_seconds": 140,
+  "new_live_meko_run": false,
+  "model_inference_verified": false,
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "output": "test_36_ticket_quality_equal_and_less_diagnosis (test_demo.CoreTests.test_36_ticket_quality_equal_and_less_diagnosis) ... ok\ntest_all_roles_contribute_each_ticket (test_demo.CoreTests.test_all_roles_contribute_each_ticket) ... ok\ntest_duplicate_checkout_event_activates_once (test_demo.CoreTests.test_duplicate_checkout_event_activates_once) ... ok\ntest_failing_verifier_never_learns (test_demo.CoreTests.test_failing_verifier_never_learns) ... ok\ntest_memory_injection_cannot_select_arbitrary_action (test_demo.CoreTests.test_memory_injection_cannot_select_arbitrary_action) ... ok\ntest_memory_read_is_scope_bound_and_writer_preserved (test_demo.CoreTests.test_memory_read_is_scope_bound_and_writer_preserved) ... ok\ntest_stale_precondition_refused (test_demo.CoreTests.test_stale_precondition_refused) ... ok\ntest_trace_tampering_and_role_impersonation (test_demo.CoreTests.test_trace_tampering_and_role_impersonation) ... ok\ntest_unknown_problem_escalates_without_learning (test_demo.CoreTests.test_unknown_problem_escalates_without_learning) ... ok\ntest_unverified_memory_never_saved (test_demo.CoreTests.test_unverified_memory_never_saved) ... ok\ntest_verifier_detects_collateral_change (test_demo.CoreTests.test_verifier_detects_collateral_change) ... ok\ntest_schema_drift_cannot_drop_datapack (test_demo.MekoContractTests.test_schema_drift_cannot_drop_datapack) ... Executing <Task finished name='Task-52' coro=<MekoContractTests.test_schema_drift_cannot_drop_datapack() done, defined at <demo>/tests/test_demo.py:141> result=None created at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py:100> took 0.103 seconds\nok\ntest_source_error_is_not_a_cache_miss (test_demo.MekoContractTests.test_source_error_is_not_a_cache_miss) ... ok\ntest_tool_error_fails_closed (test_demo.MekoContractTests.test_tool_error_fails_closed) ... ok\ntest_conflicting_memory_escalates (test_demo.MekoParsingTests.test_conflicting_memory_escalates) ... ok\ntest_realistic_nested_search_result (test_demo.MekoParsingTests.test_realistic_nested_search_result) ... ok\ntest_wrong_run_scope_and_failed_verdict_rejected (test_demo.MekoParsingTests.test_wrong_run_scope_and_failed_verdict_rejected) ... ok\ntest_observed_metadata_string_and_conversation_id (test_demo.ObservedMekoSchemaTests.test_observed_metadata_string_and_conversation_id) ... ok\ntest_real_executor_parses_provider_usage (test_model.ModelHTTPTests.test_real_executor_parses_provider_usage) ... ok\ntest_real_executor_rejects_model_action_change (test_model.ModelHTTPTests.test_real_executor_rejects_model_action_change) ... ok\ntest_credentials_missing_never_fall_back (test_model.ModelSeamTests.test_credentials_missing_never_fall_back) ... ok\ntest_model_decision_and_usage_in_evidence (test_model.ModelSeamTests.test_model_decision_and_usage_in_evidence) ... ok\ntest_model_refusal_prevents_apply_and_learning (test_model.ModelSeamTests.test_model_refusal_prevents_apply_and_learning) ... ok\n\n----------------------------------------------------------------------\nRan 23 tests in 0.254s\n\nOK\n"
+    },
+    {
+      "command": "python -m paris_demo.inspect evidence/live-meko-001",
+      "exit_code": 0,
+      "output": "Trace integrity: PASS (hash chain, not a signature)\nWorkload: 36 tickets\nBackend: meko-live\nMode: deterministic-tool-policy\nMeko verified: True\nModel verified: False\nCross-agent reuses: 30\nDiagnostic probes: 126 -> 51\nSubmission ready: False\n"
+    }
+  ],
+  "scenes": [
+    {
+      "seconds": 12,
+      "title": "PARIS: Never Solve It Twice",
+      "body": [
+        "ContextCon / Agentic support",
+        "One tested repair becomes the next agent's context.",
+        "",
+        "36 fictional tickets. Six recurring problems.",
+        "Real Meko context; deterministic support workers."
+      ],
+      "caption": "Captioned evidence walkthrough. Recorded command output plus saved live-run traces."
+    },
+    {
+      "seconds": 18,
+      "title": "A shared memory with separate responsibilities",
+      "body": [
+        "ELLIE   searches context and checks the current state",
+        "PARIS   diagnoses and applies an allowlisted repair",
+        "LIZZY   produces a resolution artifact",
+        "ZORA    tests behavior and unchanged records",
+        "",
+        "Only successful outcomes become repair memories."
+      ],
+      "caption": "Role ownership mirrors the inspected PARIS architecture. No production source is included."
+    },
+    {
+      "seconds": 20,
+      "title": "First workbook ticket: verify before learning",
+      "body": [
+        "Saved live Meko trace: SYN-001",
+        "PARIS: save_endpoint legacy -> v2",
+        "LIZZY: creates the synthetic state artifact",
+        "ZORA behavioral pass: True",
+        "Unrelated state preserved: True",
+        "Proof SHA-256: 31246af87f91f00873b12569...",
+        "PARIS: stores this verified outcome in Meko"
+      ],
+      "caption": "This scene replays the completed authenticated run; it is not a new live repair."
+    },
+    {
+      "seconds": 20,
+      "title": "Next workbook ticket: Ellie remembers",
+      "body": [
+        "Saved live Meko trace: SYN-007",
+        "Meko retrieval accepted: True",
+        "Memory writer: PARIS",
+        "Source ticket: SYN-001",
+        "Handoff: ELLIE -> PARIS",
+        "One precondition probe, then repair and reverification."
+      ],
+      "caption": "A different role reuses the first repair. The new outcome must still pass Zora."
+    },
+    {
+      "seconds": 20,
+      "title": "The comparison preserves outcome quality",
+      "body": [
+        "Identical 36-ticket workload in both arms.",
+        "Resolved: baseline 36/36; Meko 36/36",
+        "Diagnostic probes: 126 -> 51 (59.52% fewer)",
+        "30 cross-agent reuses; five in every issue family.",
+        "192 successful Meko tool receipts.",
+        "Independent readback: 36 messages per role."
+      ],
+      "caption": "Fewer diagnostic probes does not mean 59.52% fewer total calls or tokens."
+    },
+    {
+      "seconds": 20,
+      "title": "Honest measurements include the overhead",
+      "body": [
+        "Meko mean: first-time 32.831 s; repeat 21.111 s.",
+        "The in-process no-memory baseline averaged 0.152 ms.",
+        "Remote Meko was slower overall in this small workload.",
+        "Cold/repeat times include initial conversation setup.",
+        "Support-model tokens and cost were not measured.",
+        "The optional model executor has no verified live run."
+      ],
+      "caption": "Demonstrated benefit: shared verified reuse. No overall speed or model-cost claim."
+    },
+    {
+      "seconds": 15,
+      "title": "Fresh tests and evidence inspection",
+      "body": [
+        "python -m unittest discover -s tests -v",
+        "----------------------------------------------------------------------",
+        "Ran 23 tests in 0.254s",
+        "",
+        "OK",
+        "",
+        "Trace integrity: PASS (hash chain, not a signature)",
+        "Workload: 36 tickets",
+        "Backend: meko-live",
+        "Mode: deterministic-tool-policy",
+        "Meko verified: True"
+      ],
+      "caption": "These commands were executed successfully while building this recording; full output is included."
+    },
+    {
+      "seconds": 15,
+      "title": "Reproduce and inspect the source",
+      "body": [
+        "github.com/elevateforhumanity/paris-contextcon-demo",
+        "Install requirements in a private virtual environment.",
+        "Run: python -m unittest discover -s tests -v",
+        "Run the local demo, or use your dedicated Meko datapack.",
+        "Never put credentials or production data in the repo.",
+        "Live Meko verified. Model-backed inference unverified."
+      ],
+      "caption": "Source, README, 36 tickets, baseline, live traces and walkthrough script are included."
+    }
+  ]
+}

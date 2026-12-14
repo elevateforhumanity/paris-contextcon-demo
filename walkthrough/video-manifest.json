@@ -1,0 +1,8 @@
+{
+  "sha256": "5a07b9932e2e956986c6ea6b806c9802ae270512bc999e3830e47274a391791c",
+  "duration_seconds": 140,
+  "source": "actual executed command outputs and saved authenticated Meko evidence",
+  "screen_capture": false,
+  "audio": false,
+  "model_inference_verified": false
+}

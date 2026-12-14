@@ -1,0 +1,70 @@
+{
+  "backend": "local-contract-double",
+  "agent_mode": "deterministic-tool-policy",
+  "live_meko_verified": false,
+  "submission_ready": false,
+  "technical_acceptance_passed": false,
+  "model_inference_verified": false,
+  "dataset_sha256": "f1326ac9f5da11c7d1521422d2628926c3090dfe6b8835418624bdc8df150c6a",
+  "ticket_count": 36,
+  "baseline": {
+    "all": {
+      "count": 36,
+      "resolved": 36,
+      "diagnostic_steps": 126,
+      "mean_elapsed_ms": 0.1841,
+      "model_tokens": null,
+      "model_calls": 0
+    },
+    "first_time": {
+      "count": 36,
+      "resolved": 36,
+      "diagnostic_steps": 126,
+      "mean_elapsed_ms": 0.1841,
+      "model_tokens": null,
+      "model_calls": 0
+    },
+    "repeat": {
+      "count": 0,
+      "resolved": 0,
+      "diagnostic_steps": 0,
+      "mean_elapsed_ms": null,
+      "model_tokens": null,
+      "model_calls": 0
+    }
+  },
+  "shared_context": {
+    "all": {
+      "count": 36,
+      "resolved": 36,
+      "diagnostic_steps": 51,
+      "mean_elapsed_ms": 0.2872,
+      "model_tokens": null,
+      "model_calls": 0
+    },
+    "first_time": {
+      "count": 6,
+      "resolved": 6,
+      "diagnostic_steps": 21,
+      "mean_elapsed_ms": 0.4631,
+      "model_tokens": null,
+      "model_calls": 0
+    },
+    "repeat": {
+      "count": 30,
+      "resolved": 30,
+      "diagnostic_steps": 30,
+      "mean_elapsed_ms": 0.2521,
+      "model_tokens": null,
+      "model_calls": 0
+    }
+  },
+  "diagnostic_step_reduction": 0.595238,
+  "cross_agent_reuses": 30,
+  "limitations": [
+    "Model tokens are provider usage only in model mode; cost is unmeasured.",
+    "Elapsed times are wall-clock measurements of this synthetic harness, not customer support SLAs.",
+    "Local contract double is not a qualifying Meko integration.",
+    "Behavioral checks operate on a small simulated application, not a browser or production system."
+  ]
+}

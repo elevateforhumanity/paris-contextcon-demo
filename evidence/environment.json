@@ -1,0 +1,12 @@
+{
+  "python": "3.12.16",
+  "dependencies": {
+    "mcp": "1.29.0",
+    "httpx": "0.28.1",
+    "jsonschema": "4.26.0",
+    "socksio": "1.0.0"
+  },
+  "local_command": "python -m paris_demo.run --backend local --output evidence/local-run-final",
+  "tests_command": "python -m unittest discover -s tests -v",
+  "notes": "No model inference in the local evidence. SOCKS support installed for the execution host proxy."
+}

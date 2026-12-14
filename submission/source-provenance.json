@@ -1,0 +1,28 @@
+{
+  "repository": "elevate-for-humanity/Elevate-lms",
+  "commit": "f9611658eb5beb1b4c6fb1720eb6bb84259481d0",
+  "reviewed": "2026-12-14",
+  "mode": "read-only architecture inspection; original synthetic adaptation; no production source copied",
+  "files": [
+    {
+      "path": "lib/ai/unified/roles.ts",
+      "blob_sha": "d46d394134136da3b93381b78ac55832dac773b6",
+      "url": "https://github.com/elevate-for-humanity/Elevate-lms/blob/f9611658eb5beb1b4c6fb1720eb6bb84259481d0/lib/ai/unified/roles.ts"
+    },
+    {
+      "path": "lib/ai/unified/shared-memory.ts",
+      "blob_sha": "98f84510a64f0a949394024c4c727988671f941c",
+      "url": "https://github.com/elevate-for-humanity/Elevate-lms/blob/f9611658eb5beb1b4c6fb1720eb6bb84259481d0/lib/ai/unified/shared-memory.ts"
+    },
+    {
+      "path": "lib/ai/unified/shared-chat.ts",
+      "blob_sha": "c023493118e31290bfd8e148796d47e5c9077a4d",
+      "url": "https://github.com/elevate-for-humanity/Elevate-lms/blob/f9611658eb5beb1b4c6fb1720eb6bb84259481d0/lib/ai/unified/shared-chat.ts"
+    },
+    {
+      "path": "lib/ai/unified/consolidated-result.ts",
+      "blob_sha": "1576265da2c111d391c316d21575cff94b55ecad",
+      "url": "https://github.com/elevate-for-humanity/Elevate-lms/blob/f9611658eb5beb1b4c6fb1720eb6bb84259481d0/lib/ai/unified/consolidated-result.ts"
+    }
+  ]
+}
